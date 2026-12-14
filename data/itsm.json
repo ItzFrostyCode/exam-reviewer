@@ -1,0 +1,3331 @@
+{
+  "id": "itsm",
+  "name": "IT (Information Technology) Services Management",
+  "when": "Day 1 (Dec 15), 9:30 AM – 10:45 AM, Room 404",
+  "terms": [
+    {
+      "term": "Prelim",
+      "topic": "Introduction to IT (Information Technology) Service Management",
+      "questions": [
+        {
+          "question": "Service is characterized by the four (4) features of services, known as the ___ characteristics.",
+          "answer": "IHIP (Intangibility, Heterogeneity, Inseparability, Perishability)",
+          "wrong": [
+            "ITIL (Information Technology Infrastructure Library)",
+            "ITSM (Information Technology Service Management)",
+            "CCTA (Central Computer and Telecommunications Agency)"
+          ],
+          "explanation": "IHIP: Intangibility, Heterogeneity, Inseparability, Perishability."
+        },
+        {
+          "question": "IHIP stands for…",
+          "answer": "Intangibility, Heterogeneity, Inseparability, Perishability",
+          "wrong": [
+            "Intangibility, Homogeneity, Inseparability, Perishability",
+            "Integrity, Heterogeneity, Inseparability, Privacy",
+            "Intangibility, Heterogeneity, Independence, Productivity"
+          ],
+          "explanation": "The four features of services."
+        },
+        {
+          "question": "Which characteristic means a service is not a physical item?",
+          "answer": "Intangibility",
+          "wrong": [
+            "Heterogeneity",
+            "Inseparability",
+            "Perishability"
+          ],
+          "explanation": "Intangibility: it is not a physical item."
+        },
+        {
+          "question": "A service cannot be touched compared to a product that has a…",
+          "answer": "physical form",
+          "wrong": [
+            "limited shelf life",
+            "helpdesk ticket",
+            "knowledge base"
+          ],
+          "explanation": "Such as a car, a dress, or food."
+        },
+        {
+          "question": "A theater performance, a dental appointment, or financial advice cannot be touched. This is…",
+          "answer": "Intangibility",
+          "wrong": [
+            "Heterogeneity",
+            "Inseparability",
+            "Perishability"
+          ],
+          "explanation": "These are the handout’s examples of intangibility."
+        },
+        {
+          "question": "Which characteristic means a service is difficult to standardize?",
+          "answer": "Heterogeneity",
+          "wrong": [
+            "Intangibility",
+            "Inseparability",
+            "Perishability"
+          ],
+          "explanation": "Each time a service is delivered, it will be different."
+        },
+        {
+          "question": "Each time a service is delivered, it will be different as the ___ of customers can vary.",
+          "answer": "needs and behavior",
+          "wrong": [
+            "names and addresses",
+            "age and income",
+            "roles and responsibilities"
+          ],
+          "explanation": "This is heterogeneity."
+        },
+        {
+          "question": "In a massage salon, a patron requests a more complex massage and prefers a lighter one on a separate day. This is…",
+          "answer": "Heterogeneity",
+          "wrong": [
+            "Intangibility",
+            "Inseparability",
+            "Perishability"
+          ],
+          "explanation": "The handout’s example of heterogeneity."
+        },
+        {
+          "question": "Which IHIP characteristic says the production and consumption of services are simultaneous?",
+          "answer": "Inseparability",
+          "wrong": [
+            "Intangibility",
+            "Heterogeneity",
+            "Perishability"
+          ],
+          "explanation": "This is inseparability."
+        },
+        {
+          "question": "An instructor discusses concepts while students comprehend them. This is…",
+          "answer": "Inseparability",
+          "wrong": [
+            "Intangibility",
+            "Heterogeneity",
+            "Perishability"
+          ],
+          "explanation": "Also: doctors listen to patients to diagnose or recommend treatments."
+        },
+        {
+          "question": "In inseparability, the service provider is often ___ when a customer consumes the service.",
+          "answer": "physically present",
+          "wrong": [
+            "unavailable",
+            "replaced by a product",
+            "located abroad"
+          ],
+          "explanation": "Production and consumption happen at the same time."
+        },
+        {
+          "question": "Which characteristic means a service cannot be stored?",
+          "answer": "Perishability",
+          "wrong": [
+            "Intangibility",
+            "Heterogeneity",
+            "Inseparability"
+          ],
+          "explanation": "Perishable: it cannot be stored."
+        },
+        {
+          "question": "Perishable means that services have a limited…",
+          "answer": "“shelf life”",
+          "wrong": [
+            "physical form",
+            "customer base",
+            "knowledge base"
+          ],
+          "explanation": "A service cannot be stored."
+        },
+        {
+          "question": "A hotel room is not booked for Christmas night, so the service meant to be provided has perished. This is…",
+          "answer": "Perishability",
+          "wrong": [
+            "Intangibility",
+            "Heterogeneity",
+            "Inseparability"
+          ],
+          "explanation": "The same room on the following night offers a different service."
+        },
+        {
+          "question": "The development of ___ has significantly affected the extent to which the IHIP (Intangibility, Heterogeneity, Inseparability, Perishability) characteristics apply.",
+          "answer": "information and communication technology (ICT)",
+          "wrong": [
+            "the ITIL (Information Technology Infrastructure Library) glossary",
+            "disaster recovery",
+            "the Office of Government Commerce"
+          ],
+          "explanation": "It also affects how their limits on service operations can be overcome."
+        },
+        {
+          "question": "IT Service Management (ITSM) allows organizations to ___ using information technology (IT).",
+          "answer": "maximize business value",
+          "wrong": [
+            "store services",
+            "standardize every customer",
+            "remove the IT (Information Technology) team"
+          ],
+          "explanation": "ITSM (Information Technology Service Management) maximizes business value using IT (Information Technology)."
+        },
+        {
+          "question": "Which term refers to the implementation and management of quality IT (Information Technology) services that meet the needs of and deliver value to the business?",
+          "answer": "ITSM (Information Technology Service Management)",
+          "wrong": [
+            "ITIL (Information Technology Infrastructure Library)",
+            "IHIP (Intangibility, Heterogeneity, Inseparability, Perishability)",
+            "ICT (Information and Communication Technology)"
+          ],
+          "explanation": "This is the definition of IT (Information Technology) Service Management."
+        },
+        {
+          "question": "ITSM (Information Technology Service Management) demonstrates a set of practices or processes, establishing a…",
+          "answer": "service management system",
+          "wrong": [
+            "server monitoring tool",
+            "break-fix model",
+            "product with a physical form"
+          ],
+          "explanation": "Standards set requirements and good practices for this system."
+        },
+        {
+          "question": "Which is a standard for ITSM (Information Technology Service Management) that sets up requirements and good practices for the management system?",
+          "answer": "ITIL (Information Technology Infrastructure Library)",
+          "wrong": [
+            "Zabbix",
+            "Zendesk",
+            "IHIP (Intangibility, Heterogeneity, Inseparability, Perishability)"
+          ],
+          "explanation": "Industrial, national and international standards exist, such as ITIL (Information Technology Infrastructure Library)."
+        },
+        {
+          "question": "ITIL stands for…",
+          "answer": "Information Technology Infrastructure Library",
+          "wrong": [
+            "Information Technology Integration Library",
+            "Internet Technology Infrastructure List",
+            "Information Technology Incident Log"
+          ],
+          "explanation": "Information Technology Infrastructure Library."
+        },
+        {
+          "question": "In the ITSM (Information Technology Service Management) example, an employee requesting laptop maintenance must submit a request through…",
+          "answer": "a helpdesk or the organization’s portal",
+          "wrong": [
+            "the Office of Government Commerce",
+            "a social media community",
+            "the software vendor"
+          ],
+          "explanation": "The request goes to the IT (Information Technology) department."
+        },
+        {
+          "question": "The employee must ___ and await IT (Information Technology) personnel to acknowledge the request from their queue.",
+          "answer": "fill out a ticket with relevant information",
+          "wrong": [
+            "repair the laptop first",
+            "buy a replacement laptop",
+            "write a glossary"
+          ],
+          "explanation": "Then IT (Information Technology) personnel start the maintenance."
+        },
+        {
+          "question": "ITSM (Information Technology Service Management) is more than day-to-day, essential IT (Information Technology) support as it…",
+          "answer": "oversees diverse workplace technology",
+          "wrong": [
+            "only repairs laptops",
+            "only manages local servers",
+            "replaces business software"
+          ],
+          "explanation": "From desktops and local servers to business-critical software applications."
+        },
+        {
+          "question": "Which benefit affords the IT (Information Technology) team a more in-depth and precise understanding of a business’s requirements?",
+          "answer": "Business Alignment",
+          "wrong": [
+            "Increased Productivity",
+            "Satisfied End-users",
+            "Compliance"
+          ],
+          "explanation": "Critical benefit: Business Alignment."
+        },
+        {
+          "question": "Business alignment ensures everyone is on the same page and…",
+          "answer": "working toward the same goals",
+          "wrong": [
+            "using the same laptop",
+            "doing the same task",
+            "working in the same room"
+          ],
+          "explanation": "Same page, same goals."
+        },
+        {
+          "question": "An effective ITSM (Information Technology Service Management) makes processes far more ___, which is best for saving time and resources.",
+          "answer": "scalable and easier to replicate",
+          "wrong": [
+            "expensive and complex",
+            "reactive and manual",
+            "physical and touchable"
+          ],
+          "explanation": "Part of Business Alignment."
+        },
+        {
+          "question": "Effective ITSM (Information Technology Service Management) and accounted roles and associated responsibilities lead to…",
+          "answer": "increased productivity within the IT (Information Technology) team",
+          "wrong": [
+            "longer ticket resolution time",
+            "more unresolved tickets",
+            "fewer regulatory requirements"
+          ],
+          "explanation": "Critical benefit: Increased Productivity."
+        },
+        {
+          "question": "Which ITSM benefit ensures end-users receive the best service with reasonable expectations, contributing to the overall business success?",
+          "answer": "Satisfied End-users",
+          "wrong": [
+            "Business Alignment",
+            "Increased Productivity",
+            "Compliance"
+          ],
+          "explanation": "Critical benefit: Satisfied End-users."
+        },
+        {
+          "question": "Which benefit lessens the time between incident identification and solution implementation?",
+          "answer": "Improved Problem-solving",
+          "wrong": [
+            "Business Alignment",
+            "Compliance",
+            "Satisfied End-users"
+          ],
+          "explanation": "Critical benefit: Improved Problem-solving."
+        },
+        {
+          "question": "ITSM (Information Technology Service Management) improves problem-solving because it gives access to…",
+          "answer": "detailed analytics",
+          "wrong": [
+            "free hardware",
+            "government funding",
+            "physical products"
+          ],
+          "explanation": "Analytics help with incidents."
+        },
+        {
+          "question": "ITSM (Information Technology Service Management) assists in executing a more ___ approach to incidents, striking preemptively before issues do any damage.",
+          "answer": "proactive",
+          "wrong": [
+            "reactive",
+            "random",
+            "delayed"
+          ],
+          "explanation": "A proactive approach to incidents."
+        },
+        {
+          "question": "Which ITSM benefit ensures the organization is satisfying and meeting all the relevant regulatory requirements?",
+          "answer": "Compliance",
+          "wrong": [
+            "Business Alignment",
+            "Increased Productivity",
+            "Improved Problem-solving"
+          ],
+          "explanation": "Critical benefit: Compliance."
+        },
+        {
+          "question": "Many point to the introduction of ___, with a set of best practice books, as the starting point for ITSM (Information Technology Service Management).",
+          "answer": "ITIL (Information Technology Infrastructure Library)",
+          "wrong": [
+            "Zabbix",
+            "Jira Service Desk",
+            "Zendesk Suite"
+          ],
+          "explanation": "ITIL (Information Technology Infrastructure Library) is seen as the starting point."
+        },
+        {
+          "question": "When was ITIL (Information Technology Infrastructure Library) first created?",
+          "answer": "The mid-1980s",
+          "wrong": [
+            "1989 – 1996",
+            "2000 – 2001",
+            "2007"
+          ],
+          "explanation": "ITIL (Information Technology Infrastructure Library) was first created in the mid-1980s."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) was first created when the ___ government was not satisfied with the quality and strategic benefit of its IT (Information Technology) services.",
+          "answer": "British",
+          "wrong": [
+            "American",
+            "Japanese",
+            "Australian"
+          ],
+          "explanation": "It was the British government."
+        },
+        {
+          "question": "Which agency was tasked to create a set of practices for efficient and financially responsible use of IT (Information Technology) resources?",
+          "answer": "Central Computer and Telecommunications Agency",
+          "wrong": [
+            "National Privacy Commission",
+            "Atlassian",
+            "SolarWinds"
+          ],
+          "explanation": "The CCTA (Central Computer and Telecommunications Agency) was given the task."
+        },
+        {
+          "question": "CCTA stands for…",
+          "answer": "Central Computer and Telecommunications Agency",
+          "wrong": [
+            "Central Communication and Technology Association",
+            "Computer Center for Telecommunication Analysis",
+            "Central Committee on Technology Administration"
+          ],
+          "explanation": "Central Computer and Telecommunications Agency."
+        },
+        {
+          "question": "The Central Computer and Telecommunications Agency (CCTA) is now the…",
+          "answer": "Office of Government Commerce (OGC)",
+          "wrong": [
+            "Department of Information Technology",
+            "National Service Desk",
+            "IT (Information Technology) Service Management Library"
+          ],
+          "explanation": "CCTA (Central Computer and Telecommunications Agency) is now the OGC (Office of Government Commerce)."
+        },
+        {
+          "question": "The practices were for efficient and financially responsible use of IT (Information Technology) resources in the…",
+          "answer": "private and government sector",
+          "wrong": [
+            "government sector only",
+            "private sector only",
+            "education sector only"
+          ],
+          "explanation": "Both private and government."
+        },
+        {
+          "question": "When did the CCTA (Central Computer and Telecommunications Agency) develop and publish ITIL (Information Technology Infrastructure Library) v1?",
+          "answer": "1989 – 1996",
+          "wrong": [
+            "The mid-1980s",
+            "2000 – 2001",
+            "2011"
+          ],
+          "explanation": "ITIL (Information Technology Infrastructure Library) v1: 1989 – 1996."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) v1 contained…",
+          "answer": "more than 30 volumes",
+          "wrong": [
+            "nine (9) books",
+            "five (5) volumes",
+            "26 volumes"
+          ],
+          "explanation": "v1 had more than 30 volumes."
+        },
+        {
+          "question": "When was ITIL (Information Technology Infrastructure Library) v2 released?",
+          "answer": "2000 – 2001",
+          "wrong": [
+            "1989 – 1996",
+            "2007",
+            "2019"
+          ],
+          "explanation": "ITIL (Information Technology Infrastructure Library) v2: 2000 – 2001."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) v2 was released to make the framework more…",
+          "answer": "accessible and usable for IT (Information Technology) professionals",
+          "wrong": [
+            "expensive for private companies",
+            "detailed with more volumes",
+            "focused on hardware sales"
+          ],
+          "explanation": "Accessible and usable."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) v2 condensed 30 volumes into…",
+          "answer": "nine (9) books",
+          "wrong": [
+            "five (5) volumes",
+            "seven (7) books",
+            "26 books"
+          ],
+          "explanation": "Related processes were categorized together."
+        },
+        {
+          "question": "What was published for ITIL (Information Technology Infrastructure Library) v2 in 2006?",
+          "answer": "An additional glossary",
+          "wrong": [
+            "The seven guiding principles",
+            "Five lifecycle volumes",
+            "A revision of the graphics"
+          ],
+          "explanation": "2006: an additional glossary."
+        },
+        {
+          "question": "When was ITIL (Information Technology Infrastructure Library) v3 released?",
+          "answer": "2007",
+          "wrong": [
+            "2006",
+            "2011",
+            "2019"
+          ],
+          "explanation": "ITIL (Information Technology Infrastructure Library) v3: 2007."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) v3 is widely known as…",
+          "answer": "ITIL (Information Technology Infrastructure Library) 2007 Edition",
+          "wrong": [
+            "ITIL (Information Technology Infrastructure Library) 2011",
+            "ITIL (Information Technology Infrastructure Library) v4",
+            "ITIL (Information Technology Infrastructure Library) Glossary"
+          ],
+          "explanation": "The ITIL (Information Technology Infrastructure Library) 2007 Edition."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) v3 combined the ___ processes and functions of ITIL into five volumes.",
+          "answer": "26",
+          "wrong": [
+            "9",
+            "30",
+            "7"
+          ],
+          "explanation": "26 processes and functions."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) v3 has five (5) volumes, each corresponding to…",
+          "answer": "a stage of the ITIL (Information Technology Infrastructure Library) service lifecycle",
+          "wrong": [
+            "a type of helpdesk",
+            "a guiding principle",
+            "a software vendor"
+          ],
+          "explanation": "Five volumes, five lifecycle stages."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) v3 was revised with ITIL 2011 to…",
+          "answer": "resolve errors and inconsistencies in the text and graphics",
+          "wrong": [
+            "add a glossary to ITIL (Information Technology Infrastructure Library) v2",
+            "condense 30 volumes into nine books",
+            "introduce the seven guiding principles"
+          ],
+          "explanation": "The purpose of ITIL (Information Technology Infrastructure Library) 2011."
+        },
+        {
+          "question": "When was ITIL (Information Technology Infrastructure Library) v4 released?",
+          "answer": "2019",
+          "wrong": [
+            "2007",
+            "2011",
+            "2006"
+          ],
+          "explanation": "ITIL (Information Technology Infrastructure Library) v4: 2019."
+        },
+        {
+          "question": "Compared with ITIL (Information Technology Infrastructure Library) v3, ITIL v4 has…",
+          "answer": "less information about processes and more service management guidance",
+          "wrong": [
+            "more information about processes and less guidance",
+            "no service management principles",
+            "more than 30 volumes"
+          ],
+          "explanation": "It focuses on principles and concepts more than processes."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) v4 highlights a comprehensive approach to ITSM (Information Technology Service Management) through the…",
+          "answer": "seven (7) guiding principles",
+          "wrong": [
+            "four (4) IHIP (Intangibility, Heterogeneity, Inseparability, Perishability) characteristics",
+            "five (5) lifecycle volumes",
+            "nine (9) books"
+          ],
+          "explanation": "Seven guiding principles."
+        },
+        {
+          "question": "The origins of ITSM (Information Technology Service Management) are traced back to traditional IT (Information Technology) operations’ best practices and the…",
+          "answer": "general service provider community",
+          "wrong": [
+            "British government only",
+            "software vendors",
+            "mainframe manufacturers"
+          ],
+          "explanation": "Some argue ITSM (Information Technology Service Management) is older than ITIL (Information Technology Infrastructure Library)."
+        },
+        {
+          "question": "In early large-scale mainframe environments, it was common to have…",
+          "answer": "various managements for configuration, change, problem, availability, and disaster recovery",
+          "wrong": [
+            "cloud-based service desks with codeless setup",
+            "live chat and social media support",
+            "the ITIL (Information Technology Infrastructure Library) 2007 Edition"
+          ],
+          "explanation": "These optimize an operation."
+        },
+        {
+          "question": "ITSM (Information Technology Service Management) tools can be categorized based on what they can do and…",
+          "answer": "the quality they deliver",
+          "wrong": [
+            "their price",
+            "their release year",
+            "the size of the vendor"
+          ],
+          "explanation": "What they can do and the quality they deliver."
+        },
+        {
+          "question": "Which term matches this description? Communication centers that provide a single point of contact between a business/organization and its customers/employees.",
+          "answer": "Service Desks",
+          "wrong": [
+            "Helpdesks",
+            "Knowledge bases",
+            "Online communities"
+          ],
+          "explanation": "This is a service desk."
+        },
+        {
+          "question": "A service desk aims to…",
+          "answer": "streamline communication, both internally and externally",
+          "wrong": [
+            "monitor servers only",
+            "replace the IT (Information Technology) team",
+            "publish best practice books"
+          ],
+          "explanation": "Streamlined communication."
+        },
+        {
+          "question": "Which term matches this description? Designed for companies to resolve customer issues through automated complaint resolution practices such as ticket management.",
+          "answer": "Helpdesks",
+          "wrong": [
+            "Service Desks",
+            "Knowledge bases",
+            "Online communities"
+          ],
+          "explanation": "This is a helpdesk."
+        },
+        {
+          "question": "A good helpdesk tool can effectively improve the rate at which…",
+          "answer": "incidents for customers and employees are resolved",
+          "wrong": [
+            "services are stored",
+            "vendors release software",
+            "new complaints are filed"
+          ],
+          "explanation": "Faster incident resolution."
+        },
+        {
+          "question": "A service desk is ___, while a helpdesk is user-centric.",
+          "answer": "business-centric",
+          "wrong": [
+            "task-oriented",
+            "reactive",
+            "break-fix"
+          ],
+          "explanation": "Table 1: Business-centric versus User-centric."
+        },
+        {
+          "question": "A service desk focuses on the business, while a helpdesk focuses on the…",
+          "answer": "end-user",
+          "wrong": [
+            "vendor",
+            "server",
+            "government"
+          ],
+          "explanation": "Table 1: business versus end-user."
+        },
+        {
+          "question": "What type of service does a service desk provide?",
+          "answer": "Proactive Service",
+          "wrong": [
+            "Reactive Service",
+            "Break-Fix Service",
+            "Task-Oriented Service"
+          ],
+          "explanation": "A service desk is proactive."
+        },
+        {
+          "question": "What type of service does a helpdesk provide?",
+          "answer": "Reactive Service",
+          "wrong": [
+            "Proactive Service",
+            "Process Oriented Service",
+            "Business-centric Service"
+          ],
+          "explanation": "A helpdesk is reactive."
+        },
+        {
+          "question": "Which allows developing long-term solutions proactively?",
+          "answer": "Service desk",
+          "wrong": [
+            "Helpdesk",
+            "Break-Fix Model",
+            "Ticket queue"
+          ],
+          "explanation": "Table 1: service desk."
+        },
+        {
+          "question": "Which allows responding to user issues reactively?",
+          "answer": "Helpdesk",
+          "wrong": [
+            "Service desk",
+            "The Complete Picture",
+            "ITIL (Information Technology Infrastructure Library) glossary"
+          ],
+          "explanation": "Table 1: helpdesk."
+        },
+        {
+          "question": "Which follows the Break-Fix Model?",
+          "answer": "Helpdesk",
+          "wrong": [
+            "Service desk",
+            "ITIL (Information Technology Infrastructure Library) v4",
+            "ITSM (Information Technology Service Management) standard"
+          ],
+          "explanation": "Break-Fix belongs to the helpdesk."
+        },
+        {
+          "question": "Which is described as “The Complete Picture”?",
+          "answer": "Service desk",
+          "wrong": [
+            "Helpdesk",
+            "Break-Fix Model",
+            "Ticket queue"
+          ],
+          "explanation": "The Complete Picture is the service desk."
+        },
+        {
+          "question": "“If something breaks, users contact the team to fix it” describes the…",
+          "answer": "helpdesk",
+          "wrong": [
+            "service desk",
+            "ITIL (Information Technology Infrastructure Library) glossary",
+            "service lifecycle"
+          ],
+          "explanation": "Table 1: helpdesk."
+        },
+        {
+          "question": "Which works to prevent incidents in the future?",
+          "answer": "Service desk",
+          "wrong": [
+            "Helpdesk",
+            "Break-Fix Model",
+            "Ticket queue"
+          ],
+          "explanation": "Table 1: service desk."
+        },
+        {
+          "question": "A service desk is Process Oriented, while a helpdesk is…",
+          "answer": "Task-Oriented",
+          "wrong": [
+            "Business-Oriented",
+            "Vendor-Oriented",
+            "Library-Oriented"
+          ],
+          "explanation": "Table 1: Process Oriented versus Task-Oriented."
+        },
+        {
+          "question": "Which focuses on how the entire support process can be improved?",
+          "answer": "Service desk",
+          "wrong": [
+            "Helpdesk",
+            "Break-Fix Model",
+            "Ticket queue"
+          ],
+          "explanation": "Table 1: service desk."
+        },
+        {
+          "question": "A helpdesk focuses on providing…",
+          "answer": "the right solution to the user’s need",
+          "wrong": [
+            "long-term business solutions",
+            "improvement of the entire support process",
+            "prevention of future incidents"
+          ],
+          "explanation": "Table 1: helpdesk."
+        },
+        {
+          "question": "Which requirement deals with users’ expectations, what support experiences to offer, and what features the organization needs and can live without?",
+          "answer": "Understanding the Team’s Goals and Needs",
+          "wrong": [
+            "Testing the Interface",
+            "Focusing on Scalability",
+            "Exploring the Reporting Features"
+          ],
+          "explanation": "It helps find a tool that matches the team’s needs."
+        },
+        {
+          "question": "When choosing an ITSM tool, which requirement says the tool must be simple and easy to use?",
+          "answer": "Testing the Interface",
+          "wrong": [
+            "Focusing on Scalability",
+            "Exploring the Reporting Features",
+            "Understanding the Team’s Goals and Needs"
+          ],
+          "explanation": "Adjusting to a hard tool can raise a new challenge."
+        },
+        {
+          "question": "If the user interface (UI) is more intuitive…",
+          "answer": "it will take less time for employees to feel confident resolving issues and requests",
+          "wrong": [
+            "it will take more time for the team to adjust",
+            "vendor support is no longer needed",
+            "reports are no longer needed"
+          ],
+          "explanation": "This is why the interface is tested."
+        },
+        {
+          "question": "When choosing an ITSM tool, which requirement is contacting the vendor to ask if the tool can manage an increase in support cases over time?",
+          "answer": "Focusing on Scalability",
+          "wrong": [
+            "Testing the Interface",
+            "Exploring the Reporting Features",
+            "Checking the Vendor’s Reliability and Support"
+          ],
+          "explanation": "This is about scalability."
+        },
+        {
+          "question": "When choosing an ITSM tool, which requirement is about timely reports that measure employee performance, user satisfaction, and team productivity?",
+          "answer": "Exploring the Reporting Features",
+          "wrong": [
+            "Focusing on Scalability",
+            "Testing the Interface",
+            "Understanding the Team’s Goals and Needs"
+          ],
+          "explanation": "Uses report and analytics features."
+        },
+        {
+          "question": "Which is a metric the handout says is relevant to capture?",
+          "answer": "Average first response time",
+          "wrong": [
+            "Number of ITIL (Information Technology Infrastructure Library) volumes",
+            "Number of software vendors",
+            "Age of the server"
+          ],
+          "explanation": "Also satisfaction, ticket resolution time and unresolved tickets."
+        },
+        {
+          "question": "When choosing an ITSM tool, which requirement is about being assured with the right vendor that the organization can resolve any issues affecting users at the earliest?",
+          "answer": "Checking the Vendor’s Reliability and Support",
+          "wrong": [
+            "Testing the Interface",
+            "Focusing on Scalability",
+            "Exploring the Reporting Features"
+          ],
+          "explanation": "This is about the vendor."
+        },
+        {
+          "question": "Go for vendors with ___ support, as vendors only available via email might not resolve the problem promptly.",
+          "answer": "24/7",
+          "wrong": [
+            "email-only",
+            "weekday-only",
+            "monthly"
+          ],
+          "explanation": "24/7 support."
+        },
+        {
+          "question": "Which tool is a cloud-based ITSM software with features from change management tracking to self-generating knowledge bases?",
+          "answer": "SolarWinds Service Desk",
+          "wrong": [
+            "SolarWinds Web Help Desk",
+            "Zabbix",
+            "Zendesk Suite"
+          ],
+          "explanation": "Manage tickets and assets from any smartphone or tablet."
+        },
+        {
+          "question": "SolarWinds Service Desk is scalable and only charges…",
+          "answer": "per agent per monitored device",
+          "wrong": [
+            "per ticket resolved",
+            "per email received",
+            "per knowledge base article"
+          ],
+          "explanation": "Suitable for any organization."
+        },
+        {
+          "question": "Which software is slightly more minimalistic but gives access to powerful helpdesk ticketing functionalities?",
+          "answer": "SolarWinds Web Help Desk",
+          "wrong": [
+            "SolarWinds Service Desk",
+            "Jira Service Desk",
+            "Zabbix"
+          ],
+          "explanation": "SolarWinds Web Help Desk."
+        },
+        {
+          "question": "The best feature of SolarWinds Web Help Desk is its…",
+          "answer": "intuitive dashboard",
+          "wrong": [
+            "codeless configuration",
+            "live chat",
+            "open source license"
+          ],
+          "explanation": "Easier navigation while tracking tickets or checking assets."
+        },
+        {
+          "question": "Which term matches this description? A popular IT (Information Technology) server monitoring tool that is open source and freely available.",
+          "answer": "Zabbix",
+          "wrong": [
+            "Jira Service Desk",
+            "Zendesk Suite",
+            "SolarWinds Service Desk"
+          ],
+          "explanation": "It monitors network, server, cloud and application."
+        },
+        {
+          "question": "Users of Zabbix are almost guaranteed to face issues with its…",
+          "answer": "steep learning curve",
+          "wrong": [
+            "per-agent charges",
+            "lack of cloud monitoring",
+            "email-only support"
+          ],
+          "explanation": "It takes more time to learn to customize it."
+        },
+        {
+          "question": "Which term matches this description? A cloud-based ITSM (Information Technology Service Management) solution by Atlassian best known for its efficient self-service feature.",
+          "answer": "Jira Service Desk",
+          "wrong": [
+            "Zendesk Suite",
+            "Zabbix",
+            "SolarWinds Web Help Desk"
+          ],
+          "explanation": "Jira Service Desk."
+        },
+        {
+          "question": "Customers of Jira Service Desk can self-resolve tickets and queries by accessing its…",
+          "answer": "knowledge base",
+          "wrong": [
+            "live chat",
+            "server monitor",
+            "asset dashboard"
+          ],
+          "explanation": "The self-service feature."
+        },
+        {
+          "question": "Jira Service Desk can be set up with a…",
+          "answer": "codeless configuration",
+          "wrong": [
+            "steep learning curve",
+            "custom program only",
+            "30-volume manual"
+          ],
+          "explanation": "Ready to go after installation."
+        },
+        {
+          "question": "Which term matches this description? A cloud-based helpdesk management solution with customizable tools to build a customer service portal, a knowledge base, and online communities.",
+          "answer": "Zendesk Suite",
+          "wrong": [
+            "Zabbix",
+            "SolarWinds Service Desk",
+            "Jira Service Desk"
+          ],
+          "explanation": "Zendesk Suite."
+        },
+        {
+          "question": "Zendesk Suite has a ___ feature that lets users communicate with their customers more easily.",
+          "answer": "live chat",
+          "wrong": [
+            "change management tracking",
+            "server monitoring",
+            "glossary"
+          ],
+          "explanation": "Live chat."
+        },
+        {
+          "question": "In Zendesk Suite, customers can submit queries via…",
+          "answer": "email, chat, social media platforms, and phone",
+          "wrong": [
+            "email only",
+            "phone only",
+            "a helpdesk visit only"
+          ],
+          "explanation": "All in one centralized, unified console."
+        }
+      ]
+    },
+    {
+      "term": "Midterm",
+      "topic": "IT (Information Technology) Service Systems for Enterprises",
+      "questions": [
+        {
+          "question": "Which term matches this description? The most popular framework centered on delivering IT (Information Technology) services.",
+          "answer": "ITIL (Information Technology Infrastructure Library)",
+          "wrong": [
+            "DevOps",
+            "CALMS (Culture, Automation, Lean, Measurement, Sharing)",
+            "CI/CD (Continuous Integration/Continuous Delivery)"
+          ],
+          "explanation": "ITIL is considered the most popular framework."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) aims to provide guidance on how services must be…",
+          "answer": "defined, developed, built, and operated",
+          "wrong": [
+            "priced, sold, shipped, and returned",
+            "planned, hired, paid, and promoted",
+            "encrypted, shared, archived, and deleted"
+          ],
+          "explanation": "It has become the standard for organizations."
+        },
+        {
+          "question": "Which companies are known to use ITIL (Information Technology Infrastructure Library) for their internal operating guidelines?",
+          "answer": "Microsoft, IBM (International Business Machines), and Hewlett-Packard Enterprise",
+          "wrong": [
+            "Amazon, Etsy, Netflix, and Target",
+            "Accenture, Concentrix, and Alorica",
+            "Google, Facebook, and Yondu"
+          ],
+          "explanation": "These use ITIL internally."
+        },
+        {
+          "question": "In ITIL (Information Technology Infrastructure Library) V3 (version 3), ITIL is made up of…",
+          "answer": "processes and functions",
+          "wrong": [
+            "practices only",
+            "people and technology",
+            "culture and automation"
+          ],
+          "explanation": "V3 has processes and functions."
+        },
+        {
+          "question": "Which term matches this description? A structured set of activities made to accomplish specified objectives.",
+          "answer": "Process",
+          "wrong": [
+            "Function",
+            "Practice",
+            "Principle"
+          ],
+          "explanation": "This is a process."
+        },
+        {
+          "question": "A process takes different inputs to turn them into…",
+          "answer": "defined outputs",
+          "wrong": [
+            "new functions",
+            "guiding principles",
+            "team members"
+          ],
+          "explanation": "Inputs become defined outputs."
+        },
+        {
+          "question": "Which example does the handout use for a process, where steps are followed to get a desired result?",
+          "answer": "Cooking",
+          "wrong": [
+            "Driving",
+            "Banking",
+            "Teaching"
+          ],
+          "explanation": "Steps are followed to get the desired dish."
+        },
+        {
+          "question": "The main aspect of the process is the ___ between the individual steps, without interchanging, in working toward a common goal.",
+          "answer": "interconnectivity",
+          "wrong": [
+            "competition",
+            "separation",
+            "repetition"
+          ],
+          "explanation": "Interconnectivity between steps."
+        },
+        {
+          "question": "In ITIL (Information Technology Infrastructure Library) V3 (version 3), a team or group of people and the tools and resources they use to conduct processes or activities is a…",
+          "answer": "function",
+          "wrong": [
+            "process",
+            "practice",
+            "principle"
+          ],
+          "explanation": "This is a function."
+        },
+        {
+          "question": "Which are examples of teams that can be functions?",
+          "answer": "The networking team, the Java team, and the web development team",
+          "wrong": [
+            "The inputs, the triggers, and the outputs",
+            "Culture, automation, and lean",
+            "People, process, and technology"
+          ],
+          "explanation": "Teams selected for depth of knowledge."
+        },
+        {
+          "question": "Teams in a function are selected based on their…",
+          "answer": "depth of knowledge on a specific specialty",
+          "wrong": [
+            "length of service in the company",
+            "salary level",
+            "number of completed tickets"
+          ],
+          "explanation": "Specialty knowledge."
+        },
+        {
+          "question": "In ITIL (Information Technology Infrastructure Library), there are how many processes?",
+          "answer": "26",
+          "wrong": [
+            "4",
+            "7",
+            "34"
+          ],
+          "explanation": "26 processes."
+        },
+        {
+          "question": "In ITIL (Information Technology Infrastructure Library), there are how many functions?",
+          "answer": "Four (4)",
+          "wrong": [
+            "26",
+            "Seven (7)",
+            "Three (3)"
+          ],
+          "explanation": "Only four functions."
+        },
+        {
+          "question": "Processes do not run by themselves and need people to perform the activities that come from…",
+          "answer": "functions",
+          "wrong": [
+            "principles",
+            "outputs",
+            "triggers"
+          ],
+          "explanation": "Functions give the resources processes need."
+        },
+        {
+          "question": "In ITIL (Information Technology Infrastructure Library) 4, processes and functions are replaced by…",
+          "answer": "practices",
+          "wrong": [
+            "principles",
+            "elements",
+            "pipelines"
+          ],
+          "explanation": "ITIL 4 uses practices."
+        },
+        {
+          "question": "In a process, an output is achieved when it takes in inputs and the ___ kicks in.",
+          "answer": "trigger",
+          "wrong": [
+            "function",
+            "principle",
+            "license"
+          ],
+          "explanation": "The trigger starts it."
+        },
+        {
+          "question": "In ITIL 4, which concept can be considered an extension of a process, as it defines the activities and also brings various capabilities and tools together?",
+          "answer": "Practice",
+          "wrong": [
+            "Function",
+            "Principle",
+            "Pipeline"
+          ],
+          "explanation": "This is a practice."
+        },
+        {
+          "question": "ITIL (Information Technology Infrastructure Library) 4 fused functions with processes to produce the concept of…",
+          "answer": "practices",
+          "wrong": [
+            "principles",
+            "DevOps",
+            "orchestration"
+          ],
+          "explanation": "Functions + processes = practices."
+        },
+        {
+          "question": "In ITIL (Information Technology Infrastructure Library) 3, a problem management team in an organization is considered a…",
+          "answer": "function",
+          "wrong": [
+            "process",
+            "practice",
+            "principle"
+          ],
+          "explanation": "It works on problem management processes."
+        },
+        {
+          "question": "In ITIL (Information Technology Infrastructure Library) 4, the problem management team and its processes become…",
+          "answer": "problem management practice",
+          "wrong": [
+            "problem management function",
+            "problem management principle",
+            "problem management pipeline"
+          ],
+          "explanation": "A system that delivers all problem management outputs."
+        },
+        {
+          "question": "The change to practices in ITIL (Information Technology Infrastructure Library) 4 was made to…",
+          "answer": "collaborate better and to deliver value efficiently",
+          "wrong": [
+            "add more processes and functions",
+            "remove all teams",
+            "replace ITIL with DevOps"
+          ],
+          "explanation": "Better collaboration and value."
+        },
+        {
+          "question": "How many guiding principles does ITIL (Information Technology Infrastructure Library) have?",
+          "answer": "Seven (7)",
+          "wrong": [
+            "Four (4)",
+            "Five (5)",
+            "26"
+          ],
+          "explanation": "Seven guiding principles."
+        },
+        {
+          "question": "The guiding principles are a set of recommendations for ITSM (IT Service Management) that help organizations…",
+          "answer": "make smart decisions and take actions aligned with their goals",
+          "wrong": [
+            "hire more administrators",
+            "buy more servers",
+            "avoid getting feedback"
+          ],
+          "explanation": "Decisions aligned with goals."
+        },
+        {
+          "question": "Which ITIL guiding principle says everything the organization does must always bring value to its stakeholders, specifically the customers?",
+          "answer": "Focus on Value",
+          "wrong": [
+            "Start Where You Are",
+            "Think and Work Holistically",
+            "Optimize and Automate"
+          ],
+          "explanation": "Principle: Focus on Value."
+        },
+        {
+          "question": "In Focus on Value, the services should be designed with ___ in mind.",
+          "answer": "a customer’s satisfaction",
+          "wrong": [
+            "the lowest cost",
+            "the team’s convenience",
+            "the newest tool"
+          ],
+          "explanation": "Customer satisfaction."
+        },
+        {
+          "question": "Which ITIL guiding principle means not resetting everything from the start, but focusing on what is already available and improving the existing system?",
+          "answer": "Start Where You Are",
+          "wrong": [
+            "Focus on Value",
+            "Keep it Simple and Practical",
+            "Progress Iteratively with Feedback"
+          ],
+          "explanation": "Principle: Start Where You Are."
+        },
+        {
+          "question": "In Start Where You Are, it is best to assess the existing system’s ___ and use that as the starting point.",
+          "answer": "strength",
+          "wrong": [
+            "age",
+            "price",
+            "color"
+          ],
+          "explanation": "Assess strength first."
+        },
+        {
+          "question": "Which ITIL guiding principle says to divide tasks into smaller parts and focus on each step to assess the value it can provide?",
+          "answer": "Progress Iteratively with Feedback",
+          "wrong": [
+            "Think and Work Holistically",
+            "Collaborate and Promote Visibility",
+            "Start Where You Are"
+          ],
+          "explanation": "Principle: Progress Iteratively with Feedback."
+        },
+        {
+          "question": "In Progress Iteratively with Feedback, getting feedback is advised…",
+          "answer": "after every step",
+          "wrong": [
+            "only at the end of the project",
+            "once a year",
+            "only when customers complain"
+          ],
+          "explanation": "Problems are solved before it is too late."
+        },
+        {
+          "question": "Which principle takes advantage of the different strengths and weaknesses of each member of the IT (Information Technology) team through collaborative efforts?",
+          "answer": "Collaborate and Promote Visibility",
+          "wrong": [
+            "Think and Work Holistically",
+            "Focus on Value",
+            "Keep it Simple and Practical"
+          ],
+          "explanation": "Principle: Collaborate and Promote Visibility."
+        },
+        {
+          "question": "To collaborate effectively, it is best to prioritize…",
+          "answer": "honesty and visibility",
+          "wrong": [
+            "speed and secrecy",
+            "competition and skepticism",
+            "cost and pricing"
+          ],
+          "explanation": "Communicate progress, good or bad."
+        },
+        {
+          "question": "Which ITIL guiding principle says no service, practice, process, or function stands alone, and all activities should align with the same focus on the delivery of value?",
+          "answer": "Think and Work Holistically",
+          "wrong": [
+            "Collaborate and Promote Visibility",
+            "Optimize and Automate",
+            "Start Where You Are"
+          ],
+          "explanation": "Principle: Think and Work Holistically."
+        },
+        {
+          "question": "Which principle is a reminder to not over-complicate anything to be done?",
+          "answer": "Keep it Simple and Practical",
+          "wrong": [
+            "Optimize and Automate",
+            "Think and Work Holistically",
+            "Focus on Value"
+          ],
+          "explanation": "Principle: Keep it Simple and Practical."
+        },
+        {
+          "question": "Complicating any process increases the risks of…",
+          "answer": "going wrong and having more errors",
+          "wrong": [
+            "delivering faster",
+            "gaining more feedback",
+            "lowering costs"
+          ],
+          "explanation": "Keep it simple."
+        },
+        {
+          "question": "In Keep it Simple and Practical, eliminate any process, step, or action that…",
+          "answer": "does not add value to the organization or the customer",
+          "wrong": [
+            "is automated",
+            "needs more than one person",
+            "was already existing"
+          ],
+          "explanation": "Remove what adds no value."
+        },
+        {
+          "question": "Which principle says automation of any activity should be optimized first to utilize the resources to the best of their limits?",
+          "answer": "Optimize and Automate",
+          "wrong": [
+            "Keep it Simple and Practical",
+            "Progress Iteratively with Feedback",
+            "Start Where You Are"
+          ],
+          "explanation": "Principle: Optimize and Automate."
+        },
+        {
+          "question": "Automation relieves the work on…",
+          "answer": "frequent and repetitive tasks",
+          "wrong": [
+            "complex tasks that need human judgment",
+            "customer relationships",
+            "team collaboration"
+          ],
+          "explanation": "People can move to more complex tasks."
+        },
+        {
+          "question": "When applying the guiding principles, an organization…",
+          "answer": "cannot only choose one or two, but must consider all of them and how they apply together",
+          "wrong": [
+            "should choose only one principle",
+            "should choose only two principles",
+            "should apply them only to new processes"
+          ],
+          "explanation": "All principles are relevant."
+        },
+        {
+          "question": "How are ITIL (Information Technology Infrastructure Library) and DevOps related?",
+          "answer": "They are not mutually exclusive and can be complementary",
+          "wrong": [
+            "One must choose only one of them",
+            "They are the same framework",
+            "DevOps is one of the ITIL functions"
+          ],
+          "explanation": "They can complement each other."
+        },
+        {
+          "question": "Which term matches this description? The combination of development and operation teams to deliver an objective.",
+          "answer": "DevOps",
+          "wrong": [
+            "ITIL (Information Technology Infrastructure Library)",
+            "ITSM (IT Service Management)",
+            "Lean"
+          ],
+          "explanation": "This is DevOps."
+        },
+        {
+          "question": "In DevOps, the responsibility of accomplishing a task is…",
+          "answer": "a shared one",
+          "wrong": [
+            "an individual one",
+            "the manager’s only",
+            "the customer’s"
+          ],
+          "explanation": "The whole team shares the result."
+        },
+        {
+          "question": "Sharing the consequence or praise as a team creates a ___ culture that acknowledges that humans make mistakes.",
+          "answer": "blameless",
+          "wrong": [
+            "competitive",
+            "strict",
+            "silent"
+          ],
+          "explanation": "A blameless culture."
+        },
+        {
+          "question": "Which companies are known to use DevOps in their organization?",
+          "answer": "Amazon, Etsy, Netflix, and Target",
+          "wrong": [
+            "Microsoft, IBM (International Business Machines), and Hewlett-Packard Enterprise",
+            "Alorica, Genpact, and Teleperformance",
+            "Sourcefit, Yondu, and Microsourcing"
+          ],
+          "explanation": "These use DevOps."
+        },
+        {
+          "question": "What are the three (3) elements (PPT) that support and enable DevOps?",
+          "answer": "People, Process, Technology",
+          "wrong": [
+            "People, Practice, Tools",
+            "Planning, Programming, Testing",
+            "Process, Principles, Teamwork"
+          ],
+          "explanation": "PPT: People, Process, Technology."
+        },
+        {
+          "question": "Which of the three DevOps elements (People, Process, Technology) is the heart of DevOps?",
+          "answer": "People",
+          "wrong": [
+            "Process",
+            "Technology",
+            "Automation"
+          ],
+          "explanation": "People are the heart of DevOps."
+        },
+        {
+          "question": "A DevOps team is built around…",
+          "answer": "an application",
+          "wrong": [
+            "a server room",
+            "a manager",
+            "a tool license"
+          ],
+          "explanation": "Everyone responsible for it joins one team."
+        },
+        {
+          "question": "In the Application Z example, what kind of program is Application Z?",
+          "answer": "An Internet banking program for individuals and small business owners",
+          "wrong": [
+            "A hotel booking program for tourists",
+            "A ticketing program for helpdesks",
+            "A source code repository for developers"
+          ],
+          "explanation": "Internet banking."
+        },
+        {
+          "question": "In the Application Z DevOps team, who is the owner of the product and service backlog?",
+          "answer": "Product Owner",
+          "wrong": [
+            "Developer",
+            "Tester",
+            "Architect"
+          ],
+          "explanation": "This is the Product Owner."
+        },
+        {
+          "question": "Who does the coding and unit testing?",
+          "answer": "Developer",
+          "wrong": [
+            "Tester",
+            "Architect",
+            "Product Owner"
+          ],
+          "explanation": "The Developer."
+        },
+        {
+          "question": "Who is involved in developing test scripts?",
+          "answer": "Tester",
+          "wrong": [
+            "Developer",
+            "Product Owner",
+            "IT (Information Technology) Security"
+          ],
+          "explanation": "The Tester."
+        },
+        {
+          "question": "Who designs the software and is shared across multiple DevOps teams?",
+          "answer": "Architect",
+          "wrong": [
+            "Developer",
+            "Product Owner",
+            "Tester"
+          ],
+          "explanation": "The Architect."
+        },
+        {
+          "question": "Who manages aspects of IT (Information Technology) security in the DevOps team?",
+          "answer": "IT (Information Technology) Security",
+          "wrong": [
+            "Architect",
+            "Tester",
+            "Product Owner"
+          ],
+          "explanation": "The IT Security role."
+        },
+        {
+          "question": "What does CI/CD stand for in the pipeline?",
+          "answer": "Continuous Integration, Continuous Delivery, and Continuous Deployment",
+          "wrong": [
+            "Central Integration and Central Distribution",
+            "Code Inspection and Code Development",
+            "Customer Interaction and Customer Delivery"
+          ],
+          "explanation": "The CI/CD pipeline."
+        },
+        {
+          "question": "The CI/CD (Continuous Integration, Continuous Delivery, and Continuous Deployment) pipeline helps teams deliver software…",
+          "answer": "faster and more efficiently",
+          "wrong": [
+            "with more manual work",
+            "only once a year",
+            "without testing"
+          ],
+          "explanation": "DevOps best practices."
+        },
+        {
+          "question": "In the CI/CD pipeline, which stage provides a central repository for developers to use throughout a project?",
+          "answer": "Continuous Integration",
+          "wrong": [
+            "Continuous Delivery",
+            "Continuous Deployment",
+            "Continuous Measurement"
+          ],
+          "explanation": "Continuous Integration."
+        },
+        {
+          "question": "Continuous Integration automates the central repository to reduce errors and…",
+          "answer": "compile artifacts into organized builds to perform initial tests",
+          "wrong": [
+            "deploy automatically to production",
+            "write the product backlog",
+            "design the software"
+          ],
+          "explanation": "Builds and initial tests."
+        },
+        {
+          "question": "In the CI/CD pipeline, which stage delivers the builds into the test environment, then needs human intervention to deploy them into production?",
+          "answer": "Continuous Delivery",
+          "wrong": [
+            "Continuous Deployment",
+            "Continuous Integration",
+            "Continuous Sharing"
+          ],
+          "explanation": "Continuous Delivery."
+        },
+        {
+          "question": "In the CI/CD pipeline, which stage goes beyond Continuous Delivery and deploys automatically to production?",
+          "answer": "Continuous Deployment",
+          "wrong": [
+            "Continuous Delivery",
+            "Continuous Integration",
+            "Continuous Measurement"
+          ],
+          "explanation": "Continuous Deployment."
+        },
+        {
+          "question": "What is the difference between Continuous Deployment and Continuous Delivery?",
+          "answer": "Continuous Deployment is fully automated, while Continuous Delivery requires human intervention",
+          "wrong": [
+            "Continuous Delivery is fully automated, while Continuous Deployment requires human intervention",
+            "Both require human intervention",
+            "Neither delivers builds to any environment"
+          ],
+          "explanation": "Deployment is end-to-end automated."
+        },
+        {
+          "question": "Which element of DevOps is often regarded as the most important of processes?",
+          "answer": "Technology",
+          "wrong": [
+            "People",
+            "Process",
+            "Culture"
+          ],
+          "explanation": "So says the handout."
+        },
+        {
+          "question": "Why is choosing the right tools crucial?",
+          "answer": "Not all tools can be used for all technologies",
+          "wrong": [
+            "All tools are free",
+            "Only one tool exists for each team",
+            "Tools replace all people"
+          ],
+          "explanation": "Compare capabilities and compatibilities."
+        },
+        {
+          "question": "In Figure 1, the DevOps tools periodic table, each square represents…",
+          "answer": "one tool with a short symbol",
+          "wrong": [
+            "one team member",
+            "one guiding principle",
+            "one company"
+          ],
+          "explanation": "One square, one tool."
+        },
+        {
+          "question": "The DevOps tools periodic table (Version 4) is by…",
+          "answer": "digital.ai",
+          "wrong": [
+            "Advised Skills",
+            "Kaiser",
+            "Atlassian"
+          ],
+          "explanation": "The Periodic Table of DevOps Tools, V4."
+        },
+        {
+          "question": "In the DevOps tools periodic table, the symbol Gi stands for…",
+          "answer": "Git",
+          "wrong": [
+            "GitHub",
+            "Jenkins",
+            "Gmail"
+          ],
+          "explanation": "Gi = Git; Gh = GitHub."
+        },
+        {
+          "question": "In the DevOps tools periodic table, the symbol Jn stands for…",
+          "answer": "Jenkins",
+          "wrong": [
+            "JMeter",
+            "Jira",
+            "Java"
+          ],
+          "explanation": "Jn = Jenkins; Jm = JMeter."
+        },
+        {
+          "question": "In the DevOps tools periodic table, the symbol Dk stands for…",
+          "answer": "Docker",
+          "wrong": [
+            "Kubernetes",
+            "Slack",
+            "Azure"
+          ],
+          "explanation": "Dk = Docker."
+        },
+        {
+          "question": "In the DevOps tools periodic table, the symbol Ku stands for…",
+          "answer": "Kubernetes",
+          "wrong": [
+            "Docker",
+            "GitHub",
+            "Subversion"
+          ],
+          "explanation": "Ku = Kubernetes."
+        },
+        {
+          "question": "In the periodic table, the license code Fm means…",
+          "answer": "Freemium",
+          "wrong": [
+            "Free",
+            "Paid",
+            "Enterprise"
+          ],
+          "explanation": "Os = Open Source, Fr = Free, Fm = Freemium, Pd = Paid, En = Enterprise."
+        },
+        {
+          "question": "In the periodic table, the license code Os means…",
+          "answer": "Open Source",
+          "wrong": [
+            "Operating System",
+            "Online Service",
+            "Open Subscription"
+          ],
+          "explanation": "Os = Open Source."
+        },
+        {
+          "question": "For the source code repository function, which two tools can be used as both provide versioning capability?",
+          "answer": "Git and Subversion",
+          "wrong": [
+            "Docker and Kubernetes",
+            "Slack and JMeter",
+            "Jenkins and Azure"
+          ],
+          "explanation": "Git and Subversion."
+        },
+        {
+          "question": "Subversion is under which category?",
+          "answer": "CVCS (Central Version Control System)",
+          "wrong": [
+            "DVCS (Distributed Version Control System)",
+            "CI/CD (Continuous Integration/Continuous Delivery)",
+            "PaaS (Platform as a Service)"
+          ],
+          "explanation": "Subversion is centralized."
+        },
+        {
+          "question": "Git is under which category?",
+          "answer": "DVCS (Distributed Version Control System)",
+          "wrong": [
+            "CVCS (Central Version Control System)",
+            "ITSM (IT Service Management)",
+            "PaaS (Platform as a Service)"
+          ],
+          "explanation": "Git is distributed."
+        },
+        {
+          "question": "Which type of version control has a server-client relationship to store and retrieve the code?",
+          "answer": "CVCS (Central Version Control System)",
+          "wrong": [
+            "DVCS (Distributed Version Control System)",
+            "Continuous Deployment",
+            "Lean"
+          ],
+          "explanation": "Check out, change, check in."
+        },
+        {
+          "question": "Which type of version control gives each developer the entire code on their computer, requiring no check-out and check-in?",
+          "answer": "DVCS (Distributed Version Control System)",
+          "wrong": [
+            "CVCS (Central Version Control System)",
+            "Continuous Delivery",
+            "Subversion"
+          ],
+          "explanation": "This is distributed version control."
+        },
+        {
+          "question": "Why is accessing, adding, combining, and delivering code faster in DVCS (Distributed Version Control System)?",
+          "answer": "The source code is locally available",
+          "wrong": [
+            "The code is stored only on the server",
+            "Developers must check out the code first",
+            "Only one developer can work at a time"
+          ],
+          "explanation": "Each developer has the code."
+        },
+        {
+          "question": "What does CALMS stand for?",
+          "answer": "Culture, Automation, Lean, Measurement, Sharing",
+          "wrong": [
+            "Collaboration, Automation, Learning, Monitoring, Security",
+            "Culture, Agility, Lean, Management, Services",
+            "Continuous, Automated, Lean, Measured, Shared"
+          ],
+          "explanation": "The DevOps principles."
+        },
+        {
+          "question": "Which CALMS (Culture, Automation, Lean, Measurement, Sharing) principle cannot be changed in an instant because it is embedded into human behavior?",
+          "answer": "Culture",
+          "wrong": [
+            "Automation",
+            "Lean",
+            "Measurement"
+          ],
+          "explanation": "Culture."
+        },
+        {
+          "question": "Which is a behavioral trait that DevOps seeks to change?",
+          "answer": "Taking responsibility for the entire product and not just the task performed",
+          "wrong": [
+            "Working only on the assigned task",
+            "Staying in the comfort zone",
+            "Avoiding experiments"
+          ],
+          "explanation": "One of the culture traits."
+        },
+        {
+          "question": "Which CALMS principle is an enabler of faster delivery and crucial for providing rapid feedback?",
+          "answer": "Automation",
+          "wrong": [
+            "Culture",
+            "Lean",
+            "Sharing"
+          ],
+          "explanation": "Principle: Automation."
+        },
+        {
+          "question": "Which tasks can be efficiently automated?",
+          "answer": "Repetitive tasks that do not require human intelligence",
+          "wrong": [
+            "Tasks that need creativity",
+            "Team conversations",
+            "Deciding what customers value"
+          ],
+          "explanation": "Repetitive tasks."
+        },
+        {
+          "question": "Because cloud infrastructures are much utilized, servers can now be created through…",
+          "answer": "coding",
+          "wrong": [
+            "manual wiring only",
+            "paper requests",
+            "check-out and check-in"
+          ],
+          "explanation": "Infrastructure through code."
+        },
+        {
+          "question": "DevOps borrowed from Lean technology, which is about…",
+          "answer": "keeping things simple and not overcomplicating them",
+          "wrong": [
+            "buying as many tools as possible",
+            "adding more approval steps",
+            "working alone"
+          ],
+          "explanation": "Principle: Lean."
+        },
+        {
+          "question": "The second part of the Lean principle is to…",
+          "answer": "reduce waste such as defects and convoluted processes",
+          "wrong": [
+            "increase the number of processes",
+            "automate the culture",
+            "hire more testers"
+          ],
+          "explanation": "Reduce waste."
+        },
+        {
+          "question": "Which CALMS principle says the only way to find out whether the outcome is favorable is by measuring it?",
+          "answer": "Measurement",
+          "wrong": [
+            "Automation",
+            "Sharing",
+            "Culture"
+          ],
+          "explanation": "Principle: Measurement."
+        },
+        {
+          "question": "Measurements in monitoring applications and infrastructure can indicate when an event is…",
+          "answer": "a warning or an exception",
+          "wrong": [
+            "a product or a service",
+            "a function or a process",
+            "free or paid"
+          ],
+          "explanation": "Warnings and exceptions."
+        },
+        {
+          "question": "Which CALMS principle is the need for collaboration and knowledge sharing between people?",
+          "answer": "Sharing",
+          "wrong": [
+            "Culture",
+            "Lean",
+            "Measurement"
+          ],
+          "explanation": "Principle: Sharing."
+        },
+        {
+          "question": "Sharing leads to collaboration instead of…",
+          "answer": "competition and skepticism",
+          "wrong": [
+            "automation and speed",
+            "honesty and visibility",
+            "measurement and feedback"
+          ],
+          "explanation": "Collaboration over competition."
+        }
+      ]
+    },
+    {
+      "term": "Prefinal",
+      "topic": "IT (Information Technology) Service Systems Economics Part I",
+      "questions": [
+        {
+          "question": "Which term matches this description? The structure of production, distribution, and utilization of goods and services.",
+          "answer": "Economy",
+          "wrong": [
+            "Outsourcing",
+            "Orchestration",
+            "Digital transformation"
+          ],
+          "explanation": "This is the definition of an economy."
+        },
+        {
+          "question": "The IT (Information Technology) Services market covers a range of services utilized by organizations to create, manage, and deliver…",
+          "answer": "information",
+          "wrong": [
+            "hardware",
+            "buildings",
+            "currency"
+          ],
+          "explanation": "It also includes services that assist with other business functions."
+        },
+        {
+          "question": "IT (Information Technology) services ensure that IT infrastructure, applications, and systems are efficiently implemented, operated, and…",
+          "answer": "optimized",
+          "wrong": [
+            "replaced",
+            "outsourced",
+            "discarded"
+          ],
+          "explanation": "To support business objectives and requirements."
+        },
+        {
+          "question": "The services offered depend on the service provider and the…",
+          "answer": "client’s requirements",
+          "wrong": [
+            "government’s budget",
+            "market’s exchange rate",
+            "employee’s salary"
+          ],
+          "explanation": "Provider and client requirements."
+        },
+        {
+          "question": "How many distinct IT (Information Technology) service markets are there in the Philippines?",
+          "answer": "Four (4)",
+          "wrong": [
+            "Three (3)",
+            "Five (5)",
+            "Six (6)"
+          ],
+          "explanation": "Consulting and Implementation, BPO (Business Process Outsourcing), ITO (IT Outsourcing), and Other IT Services."
+        },
+        {
+          "question": "Which IT service market covers advisory services for businesses to evaluate their technology strategies and align them with their business strategies or internal processes?",
+          "answer": "IT (Information Technology) Consulting and Implementation",
+          "wrong": [
+            "BPO (Business Process Outsourcing)",
+            "ITO (Information Technology Outsourcing)",
+            "Other IT (Information Technology) Services"
+          ],
+          "explanation": "This market covers advisory services."
+        },
+        {
+          "question": "Which company offers IT (Information Technology) consulting and implementation outside of the BPO (Business Process Outsourcing) operations it is mostly known for?",
+          "answer": "Accenture",
+          "wrong": [
+            "Sourcefit",
+            "Yondu",
+            "Alorica"
+          ],
+          "explanation": "Accenture."
+        },
+        {
+          "question": "Accenture offers cloud strategy and design to…",
+          "answer": "maximize a company’s cloud investment and its benefits",
+          "wrong": [
+            "repair screens and batteries",
+            "certify students in networking",
+            "replace call center employees"
+          ],
+          "explanation": "Cloud strategy and design."
+        },
+        {
+          "question": "Accenture’s intelligent operating model is built for…",
+          "answer": "agility, resiliency, and growth",
+          "wrong": [
+            "speed, cost, and storage",
+            "accuracy, property, and access",
+            "confidentiality, integrity, and availability"
+          ],
+          "explanation": "To respond to market demands."
+        },
+        {
+          "question": "Which is an IT (Information Technology) Consulting and Implementation company in the Philippines?",
+          "answer": "Emerio Philippines, Inc.",
+          "wrong": [
+            "Concentrix",
+            "Sourcefit",
+            "Teleperformance"
+          ],
+          "explanation": "Listed: Emerio Philippines, Global BrainForce, Genie Technologies, I-Asiatic Innovations, Tsukiden Global Solutions."
+        },
+        {
+          "question": "Which is NOT listed as an IT (Information Technology) Consulting and Implementation company in the Philippines?",
+          "answer": "Microsourcing",
+          "wrong": [
+            "Global BrainForce",
+            "Genie Technologies, Inc.",
+            "I-Asiatic Innovations"
+          ],
+          "explanation": "Microsourcing is an ITO (IT Outsourcing) company."
+        },
+        {
+          "question": "Revenue in the IT (Information Technology) Consulting and Implementation market in the Philippines is projected to reach up to ___ in 2023.",
+          "answer": "$106.6 million",
+          "wrong": [
+            "$596.2 million",
+            "$0.62 billion",
+            "$2 billion"
+          ],
+          "explanation": "$106.6 million."
+        },
+        {
+          "question": "Which IT service market is the transfer of the entire business process from a company to an IT-based third party?",
+          "answer": "BPO (Business Process Outsourcing)",
+          "wrong": [
+            "ITO (Information Technology Outsourcing)",
+            "IT (Information Technology) Consulting and Implementation",
+            "System integration"
+          ],
+          "explanation": "This is BPO."
+        },
+        {
+          "question": "BPO stands for…",
+          "answer": "Business Process Outsourcing",
+          "wrong": [
+            "Business Product Operations",
+            "Basic Process Organization",
+            "Business Portal Outsourcing"
+          ],
+          "explanation": "Business Process Outsourcing."
+        },
+        {
+          "question": "Human resources is an example of a ___ business process.",
+          "answer": "back office",
+          "wrong": [
+            "front office",
+            "head office",
+            "home office"
+          ],
+          "explanation": "Back office."
+        },
+        {
+          "question": "Customer service in call centers is an example of a ___ business process.",
+          "answer": "front office",
+          "wrong": [
+            "back office",
+            "research office",
+            "security office"
+          ],
+          "explanation": "Front office."
+        },
+        {
+          "question": "The Philippines’ IT-BPO (Information Technology - Business Process Outsourcing) sector makes up what share of the global market?",
+          "answer": "13%",
+          "wrong": [
+            "10.69%",
+            "25%",
+            "6.70%"
+          ],
+          "explanation": "13% of the global market share."
+        },
+        {
+          "question": "The Philippines’ IT-BPO (Information Technology - Business Process Outsourcing) sector is ranked 1st in…",
+          "answer": "voice-related services",
+          "wrong": [
+            "system integration",
+            "hardware repair",
+            "cloud infrastructure"
+          ],
+          "explanation": "According to Outsourcing Journal."
+        },
+        {
+          "question": "Who said the Philippines is ranked 1st in voice-related services with 13% of the global market share?",
+          "answer": "Outsourcing Journal",
+          "wrong": [
+            "Statista",
+            "IBPAP (IT and Business Process Association of the Philippines)",
+            "DICT (Department of Information and Communications Technology)"
+          ],
+          "explanation": "According to Outsourcing Journal."
+        },
+        {
+          "question": "IBPAP stands for…",
+          "answer": "IT and Business Process Association of the Philippines",
+          "wrong": [
+            "International Bureau of Process and Administration of the Philippines",
+            "Information and Business Platform Association of the Pacific",
+            "IT Board for Private Agencies in the Philippines"
+          ],
+          "explanation": "IT (Information Technology) and Business Process Association of the Philippines."
+        },
+        {
+          "question": "IBPAP (IT and Business Process Association of the Philippines) estimated that the market earned ___ in 2021.",
+          "answer": "$29 billion",
+          "wrong": [
+            "$2 billion",
+            "$3 billion",
+            "$86 billion"
+          ],
+          "explanation": "$29 billion in 2021."
+        },
+        {
+          "question": "In 2021, how many full-time employees did the market add?",
+          "answer": "120,000",
+          "wrong": [
+            "1.44 million",
+            "25,000",
+            "12,000"
+          ],
+          "explanation": "Another 120,000 full-time employees."
+        },
+        {
+          "question": "The added employees in 2021 created a workforce of…",
+          "answer": "1.44 million",
+          "wrong": [
+            "120,000",
+            "2.9 million",
+            "13 million"
+          ],
+          "explanation": "A workforce of 1.44 million."
+        },
+        {
+          "question": "The Philippines government implemented the ___ to support the industry in establishing ecozones and ICT (Information and Communication Technology) hubs.",
+          "answer": "Special Economic Zone Act of 1995",
+          "wrong": [
+            "Data Privacy Act of 2012",
+            "Digital Cities 2025 program",
+            "Business Process Act of 2021"
+          ],
+          "explanation": "Special Economic Zone Act of 1995."
+        },
+        {
+          "question": "DICT stands for…",
+          "answer": "Department of Information and Communications Technology",
+          "wrong": [
+            "Department of Internet and Computer Technology",
+            "Digital Institute of Cities and Technology",
+            "Department of Industry, Commerce and Trade"
+          ],
+          "explanation": "Department of Information and Communications Technology."
+        },
+        {
+          "question": "Which program did the DICT (Department of Information and Communications Technology) launch?",
+          "answer": "Digital Cities 2025",
+          "wrong": [
+            "Special Economic Zone 1995",
+            "Smart Offices 2028",
+            "Voice Services 2023"
+          ],
+          "explanation": "The ‘Digital Cities 2025’ program."
+        },
+        {
+          "question": "The ‘Digital Cities 2025’ program assists how many areas outside Metro Manila in becoming digital cities by 2025?",
+          "answer": "25",
+          "wrong": [
+            "13",
+            "20",
+            "95"
+          ],
+          "explanation": "25 areas."
+        },
+        {
+          "question": "Which is one of the popular BPO (Business Process Outsourcing) companies in the Philippines?",
+          "answer": "Concentrix",
+          "wrong": [
+            "Yondu",
+            "Microsourcing",
+            "Global BrainForce"
+          ],
+          "explanation": "Listed: Alorica, Concentrix, Genpact, IBM (International Business Machines), Sutherland Global Services, Teleperformance."
+        },
+        {
+          "question": "Which is NOT listed as a popular BPO (Business Process Outsourcing) company in the Philippines?",
+          "answer": "Sourcefit",
+          "wrong": [
+            "Alorica",
+            "Genpact",
+            "Sutherland Global Services"
+          ],
+          "explanation": "Sourcefit is an ITO (IT Outsourcing) company."
+        },
+        {
+          "question": "Revenue in the BPO (Business Process Outsourcing) market in the Philippines is projected to reach up to ___ in 2023.",
+          "answer": "$0.62 billion",
+          "wrong": [
+            "$106.6 million",
+            "$596.2 million",
+            "$29 billion"
+          ],
+          "explanation": "$0.62 billion."
+        },
+        {
+          "question": "Which IT service market is the external contracting of IT functions, services, and projects instead of relying on company-owned resources?",
+          "answer": "ITO (Information Technology Outsourcing)",
+          "wrong": [
+            "BPO (Business Process Outsourcing)",
+            "IT (Information Technology) Consulting and Implementation",
+            "Other IT (Information Technology) Services"
+          ],
+          "explanation": "This is IT Outsourcing."
+        },
+        {
+          "question": "ITO stands for…",
+          "answer": "IT Outsourcing",
+          "wrong": [
+            "IT Operations",
+            "Internet Technology Organization",
+            "Integrated Technology Office"
+          ],
+          "explanation": "ITO: IT (Information Technology) Outsourcing."
+        },
+        {
+          "question": "If an organization outsources an IT (Information Technology) task, it will be able to focus on its…",
+          "answer": "main functions",
+          "wrong": [
+            "office space",
+            "maintenance and utilities",
+            "supplier’s business"
+          ],
+          "explanation": "It can focus on its main functions."
+        },
+        {
+          "question": "Outsourcing allows an organization to save internal resources and costs in…",
+          "answer": "office space, maintenance, and utilities",
+          "wrong": [
+            "taxes, licenses, and permits",
+            "marketing, sales, and pricing",
+            "exchange rates, wars, and pandemics"
+          ],
+          "explanation": "The savings named in the handout."
+        },
+        {
+          "question": "Which global company outsources employees to the Philippines, from IT (Information Technology) experts to analytical consultants?",
+          "answer": "Google",
+          "wrong": [
+            "Facebook",
+            "Hewlett-Packard (HP)",
+            "IBM (International Business Machines)"
+          ],
+          "explanation": "Google."
+        },
+        {
+          "question": "Which company employs software specialists and subcontracts customer support providers and content moderators in the Philippines?",
+          "answer": "Facebook",
+          "wrong": [
+            "Google",
+            "Hewlett-Packard (HP)",
+            "IBM (International Business Machines)"
+          ],
+          "explanation": "Facebook."
+        },
+        {
+          "question": "Which company assigns IT (Information Technology) functions like network management and infrastructure maintenance to IT outsourcing companies in the Philippines?",
+          "answer": "IBM (International Business Machines)",
+          "wrong": [
+            "Google",
+            "Facebook",
+            "Hewlett-Packard (HP)"
+          ],
+          "explanation": "IBM."
+        },
+        {
+          "question": "Which company works with offshoring service providers in the Philippines for customer support and IT (Information Technology) services?",
+          "answer": "Hewlett-Packard (HP)",
+          "wrong": [
+            "Google",
+            "Facebook",
+            "IBM (International Business Machines)"
+          ],
+          "explanation": "HP."
+        },
+        {
+          "question": "Which is an IT (Information Technology) Outsourcing company in the Philippines?",
+          "answer": "Yondu",
+          "wrong": [
+            "Alorica",
+            "Genie Technologies, Inc.",
+            "Teleperformance"
+          ],
+          "explanation": "Listed: Microsourcing, Sourcefit, Yondu."
+        },
+        {
+          "question": "Revenue in the ITO (Information Technology Outsourcing) market in the Philippines is projected to reach up to ___ in 2023.",
+          "answer": "$596.2 million",
+          "wrong": [
+            "$106.6 million",
+            "$0.62 billion",
+            "$1,771 billion"
+          ],
+          "explanation": "$596.2 million."
+        },
+        {
+          "question": "System integration, software installation and support, and IT (Information Technology) education and training belong to…",
+          "answer": "Other IT (Information Technology) Services",
+          "wrong": [
+            "IT (Information Technology) Consulting and Implementation",
+            "BPO (Business Process Outsourcing)",
+            "ITO (Information Technology Outsourcing)"
+          ],
+          "explanation": "The area not specifically mentioned by the other three."
+        },
+        {
+          "question": "Which IT (Information Technology) services are offered on social media in the Philippines?",
+          "answer": "Screen and battery repairs, hard drive and memory restoration, and basic login/credential resets",
+          "wrong": [
+            "Cloud strategy and intelligent operating models",
+            "Call center and human resources processes",
+            "Special economic zones and digital cities"
+          ],
+          "explanation": "These are offered on social media."
+        },
+        {
+          "question": "CNCTC, Inc. stands for…",
+          "answer": "Computer Networking Career & Training Center, Inc.",
+          "wrong": [
+            "Computer Network Certification and Technology Council, Inc.",
+            "Central Networking and Computer Training College, Inc.",
+            "Cloud Network Consulting and Technical Center, Inc."
+          ],
+          "explanation": "Computer Networking Career & Training Center, Inc."
+        },
+        {
+          "question": "CNCTC, Inc. (Computer Networking Career & Training Center, Inc.) offers IT (Information Technology) training for certifications in…",
+          "answer": "RedHat, Microsoft, TESDA (Technical Education and Skills Development Authority), Azure, and Amazon AWS (Amazon Web Services)",
+          "wrong": [
+            "Cisco, Oracle, and Google only",
+            "accounting, nursing, and engineering",
+            "Alorica, Concentrix, and Genpact"
+          ],
+          "explanation": "The certifications named in the handout."
+        },
+        {
+          "question": "Revenue in the Other IT (Information Technology) Services market in the Philippines is projected to reach up to ___ in 2023.",
+          "answer": "$0.62 billion",
+          "wrong": [
+            "$106.6 million",
+            "$596.2 million",
+            "$10.69 billion"
+          ],
+          "explanation": "$0.62 billion."
+        },
+        {
+          "question": "Overall, the revenue of the IT (Information Technology) service markets in the Philippines is projected to reach ___ in 2023.",
+          "answer": "$2 billion",
+          "wrong": [
+            "$3 billion",
+            "$29 billion",
+            "$61 billion"
+          ],
+          "explanation": "$2 billion."
+        },
+        {
+          "question": "The Philippine IT (Information Technology) service revenue is expected to experience an annual growth rate of…",
+          "answer": "10.69%",
+          "wrong": [
+            "8.58%",
+            "6.80%",
+            "13%"
+          ],
+          "explanation": "10.69%."
+        },
+        {
+          "question": "The annual growth rate will result in a Philippine market volume of ___ by 2028.",
+          "answer": "$3 billion",
+          "wrong": [
+            "$2 billion",
+            "$29 billion",
+            "$85 billion"
+          ],
+          "explanation": "$3 billion by 2028."
+        },
+        {
+          "question": "Companies around the world are implementing IT (Information Technology) services due to the advent of ___ that eliminates monotonous tasks.",
+          "answer": "automation",
+          "wrong": [
+            "outsourcing",
+            "pandemics",
+            "certification"
+          ],
+          "explanation": "Also due to huge changes in client demand."
+        },
+        {
+          "question": "Huge changes in client demand include…",
+          "answer": "tailored pricing and improved customer experience",
+          "wrong": [
+            "fixed pricing and fewer services",
+            "more monotonous tasks",
+            "lower internet speed"
+          ],
+          "explanation": "Tailored pricing and improved customer experience."
+        },
+        {
+          "question": "Due to the ___, companies have realized the necessity for digital adoption in their business operations.",
+          "answer": "COVID-19 (coronavirus disease 2019) pandemic",
+          "wrong": [
+            "Russia-Ukraine war",
+            "Special Economic Zone Act",
+            "Digital Cities 2025 program"
+          ],
+          "explanation": "Such as remote work support, software support, and data security."
+        },
+        {
+          "question": "Which country is projected to generate the most revenue in 2023?",
+          "answer": "United States (US)",
+          "wrong": [
+            "United Kingdom (UK)",
+            "Japan",
+            "China"
+          ],
+          "explanation": "US: $455 billion."
+        },
+        {
+          "question": "The United States (US) is projected to reach ___ in revenue in 2023.",
+          "answer": "$455 billion",
+          "wrong": [
+            "$86 billion",
+            "$629 billion",
+            "$83 billion"
+          ],
+          "explanation": "$455 billion."
+        },
+        {
+          "question": "The dominant market of the United States (US) is…",
+          "answer": "IT (Information Technology) Outsourcing",
+          "wrong": [
+            "BPO (Business Process Outsourcing)",
+            "Other IT (Information Technology) Services",
+            "IT (Information Technology) Consulting and Implementation"
+          ],
+          "explanation": "IT Outsourcing: $168 billion."
+        },
+        {
+          "question": "What comes second in the United States (US) market?",
+          "answer": "Other IT (Information Technology) Services",
+          "wrong": [
+            "BPO (Business Process Outsourcing)",
+            "IT (Information Technology) Outsourcing",
+            "IT (Information Technology) Consulting and Implementation"
+          ],
+          "explanation": "Other IT Services: $134.30 billion."
+        },
+        {
+          "question": "Projected IT (Information Technology) Outsourcing revenue of the United States (US) in 2023:",
+          "answer": "$168 billion",
+          "wrong": [
+            "$134.30 billion",
+            "$127.90 billion",
+            "$24.5 billion"
+          ],
+          "explanation": "$168 billion."
+        },
+        {
+          "question": "Projected BPO (Business Process Outsourcing) revenue of the United States (US) in 2023:",
+          "answer": "$127.90 billion",
+          "wrong": [
+            "$168 billion",
+            "$134.30 billion",
+            "$24.5 billion"
+          ],
+          "explanation": "$127.90 billion."
+        },
+        {
+          "question": "The United States (US) is expected to have a market volume of ___ by 2028.",
+          "answer": "$629 billion",
+          "wrong": [
+            "$455 billion",
+            "$117 billion",
+            "$1,771 billion"
+          ],
+          "explanation": "Annual growth rate of 6.70%."
+        },
+        {
+          "question": "The expected annual growth rate of the United States (US) is…",
+          "answer": "6.70%",
+          "wrong": [
+            "6.26%",
+            "6.80%",
+            "8.58%"
+          ],
+          "explanation": "6.70%."
+        },
+        {
+          "question": "The revenue in the United Kingdom (UK) is projected to reach ___ in 2023.",
+          "answer": "$86 billion",
+          "wrong": [
+            "$83 billion",
+            "$73 billion",
+            "$61 billion"
+          ],
+          "explanation": "$86 billion."
+        },
+        {
+          "question": "The dominant market in the United Kingdom (UK), with $32 billion, is…",
+          "answer": "IT (Information Technology) Outsourcing",
+          "wrong": [
+            "Other IT (Information Technology) Services",
+            "BPO (Business Process Outsourcing)",
+            "IT (Information Technology) Consulting"
+          ],
+          "explanation": "IT Outsourcing: $32 billion."
+        },
+        {
+          "question": "The United Kingdom (UK) is expected to have a market volume of ___ by 2028.",
+          "answer": "$117 billion",
+          "wrong": [
+            "$106 billion",
+            "$110 billion",
+            "$85 billion"
+          ],
+          "explanation": "Annual growth rate of 6.26%."
+        },
+        {
+          "question": "Japan’s projected revenue in 2023, which puts it in third place:",
+          "answer": "$83 billion",
+          "wrong": [
+            "$86 billion",
+            "$73 billion",
+            "$106 billion"
+          ],
+          "explanation": "$83 billion."
+        },
+        {
+          "question": "Japan’s projected IT (Information Technology) Outsourcing market volume in 2023:",
+          "answer": "$33 billion",
+          "wrong": [
+            "$23.96 billion",
+            "$21.96 billion",
+            "$4.4 billion"
+          ],
+          "explanation": "$33 billion."
+        },
+        {
+          "question": "Japan is expected to have a market volume of ___ by 2028.",
+          "answer": "$106 billion",
+          "wrong": [
+            "$110 billion",
+            "$117 billion",
+            "$85 billion"
+          ],
+          "explanation": "Annual growth rate of 4.93%."
+        },
+        {
+          "question": "China is in what place among the key players?",
+          "answer": "4th",
+          "wrong": [
+            "2nd",
+            "3rd",
+            "5th"
+          ],
+          "explanation": "4th place with $73 billion."
+        },
+        {
+          "question": "China’s projected revenue in 2023:",
+          "answer": "$73 billion",
+          "wrong": [
+            "$83 billion",
+            "$61 billion",
+            "$110 billion"
+          ],
+          "explanation": "$73 billion."
+        },
+        {
+          "question": "In China, which market is in 2nd place?",
+          "answer": "BPO (Business Process Outsourcing)",
+          "wrong": [
+            "Other IT (Information Technology) Services",
+            "IT (Information Technology) Outsourcing",
+            "IT (Information Technology) Consulting"
+          ],
+          "explanation": "BPO: $23.13 billion."
+        },
+        {
+          "question": "China is expected to have a market volume of $110 billion by 2028, thus outpacing Japan by…",
+          "answer": "$4 billion",
+          "wrong": [
+            "$3 billion",
+            "$10 billion",
+            "$37 billion"
+          ],
+          "explanation": "$110 billion versus $106 billion."
+        },
+        {
+          "question": "Which of the key players has the highest expected annual growth rate?",
+          "answer": "China",
+          "wrong": [
+            "United States (US)",
+            "Germany",
+            "Japan"
+          ],
+          "explanation": "China: 8.58%."
+        },
+        {
+          "question": "Germany is projected to have a ___ revenue reach in 2023.",
+          "answer": "$61 billion",
+          "wrong": [
+            "$73 billion",
+            "$85 billion",
+            "$25 billion"
+          ],
+          "explanation": "$61 billion."
+        },
+        {
+          "question": "Germany’s projected IT (Information Technology) Outsourcing market volume, according to the handout text:",
+          "answer": "$25 billion",
+          "wrong": [
+            "$18.17 billion",
+            "$14.48 billion",
+            "$3.5 billion"
+          ],
+          "explanation": "The text says $25 billion; the chart labels it 45."
+        },
+        {
+          "question": "Germany is expected to have a market volume of ___ by 2028.",
+          "answer": "$85 billion",
+          "wrong": [
+            "$61 billion",
+            "$106 billion",
+            "$117 billion"
+          ],
+          "explanation": "Annual growth rate of 6.80%."
+        },
+        {
+          "question": "The Statista data include which enterprises?",
+          "answer": "B2G (Business-to-Government), B2B (Business-to-Business), and B2C (Business-to-Customer)",
+          "wrong": [
+            "B2G (Business-to-Government) only",
+            "C2C (Customer-to-Customer) only",
+            "BPO (Business Process Outsourcing) only"
+          ],
+          "explanation": "B2G, B2B and B2C."
+        },
+        {
+          "question": "The figures are based on enterprises’ technology spending on…",
+          "answer": "products, consulting, and outsourcing services",
+          "wrong": [
+            "salaries, rent, and utilities",
+            "taxes, licenses, and permits",
+            "advertising, travel, and training"
+          ],
+          "explanation": "Technology spending."
+        },
+        {
+          "question": "The data is patterned using…",
+          "answer": "current exchange rates",
+          "wrong": [
+            "2015 prices",
+            "fixed salaries",
+            "stock market values"
+          ],
+          "explanation": "Current exchange rates."
+        },
+        {
+          "question": "How often is the market updated in case market dynamics change?",
+          "answer": "Twice a year",
+          "wrong": [
+            "Once a year",
+            "Every month",
+            "Every five years"
+          ],
+          "explanation": "Twice a year."
+        },
+        {
+          "question": "Besides the COVID-19 (coronavirus disease 2019) pandemic, which event is considered at a country-specific level?",
+          "answer": "The Russia-Ukraine war",
+          "wrong": [
+            "The Special Economic Zone Act",
+            "The Digital Cities 2025 program",
+            "The release of ITIL (Information Technology Infrastructure Library) v4"
+          ],
+          "explanation": "The ongoing Russia-Ukraine war."
+        },
+        {
+          "question": "The demand for IT (Information Technology) services has been increasing since 2021, which ensures business continuity and strengthens…",
+          "answer": "business resilience to future disruption",
+          "wrong": [
+            "monotonous tasks",
+            "dependence on company-owned resources",
+            "mall stall marketing"
+          ],
+          "explanation": "Business resilience."
+        },
+        {
+          "question": "The global IT (Information Technology) Services market is expected to reach approximately ___ in 2028.",
+          "answer": "US$1,771 billion",
+          "wrong": [
+            "US$629 billion",
+            "US$455 billion",
+            "US$3 billion"
+          ],
+          "explanation": "US$1,771 billion."
+        }
+      ]
+    },
+    {
+      "term": "Final",
+      "topic": "IT (Information Technology) Service System Design",
+      "questions": [
+        {
+          "question": "The success of the IT (Information Technology) service system, regardless of any strategy, depends on how well the design and management of the ___ is.",
+          "answer": "customer-experience system",
+          "wrong": [
+            "network of suppliers",
+            "helpdesk ticket queue",
+            "marketing campaign"
+          ],
+          "explanation": "It depends on the customer-experience system."
+        },
+        {
+          "question": "A customer-experience system must deliver a…",
+          "answer": "unique positive experience",
+          "wrong": [
+            "strict compliance experience",
+            "standard low-cost experience",
+            "one-time experience"
+          ],
+          "explanation": "It must deliver a unique positive experience."
+        },
+        {
+          "question": "Which model can be used to introduce the customer-experience system?",
+          "answer": "Expectancy-disconfirmation model",
+          "wrong": [
+            "Break-fix model",
+            "Value-in-exchange model",
+            "Service desk model"
+          ],
+          "explanation": "The expectancy-disconfirmation model."
+        },
+        {
+          "question": "An expectancy-disconfirmation model is used to explain customer satisfaction with public services based on…",
+          "answer": "the initial expectations about a service/product before buying or using it",
+          "wrong": [
+            "the number of suppliers in the network",
+            "the company’s industry certifications",
+            "the price of the service after using it"
+          ],
+          "explanation": "It is based on initial expectations."
+        },
+        {
+          "question": "In Figure 1, what is box (1)?",
+          "answer": "Initial Customer Expectations",
+          "wrong": [
+            "Shaped Customer Expectations",
+            "Company Designs Customer-Experience System",
+            "Actual Customer Experience"
+          ],
+          "explanation": "Box 1: Initial Customer Expectations."
+        },
+        {
+          "question": "In Figure 1, what is box (2)?",
+          "answer": "Company Develops & Communicates Value Proposition",
+          "wrong": [
+            "Company Designs Customer-Experience System",
+            "Initial Customer Expectations",
+            "Shaped Customer Expectations"
+          ],
+          "explanation": "Box 2: the company develops and communicates the value proposition."
+        },
+        {
+          "question": "In Figure 1, what is box (3)?",
+          "answer": "Company Designs Customer-Experience System",
+          "wrong": [
+            "Company Develops & Communicates Value Proposition",
+            "Shaped Customer Expectations",
+            "Actual Customer Experience"
+          ],
+          "explanation": "Box 3: the company designs the customer-experience system."
+        },
+        {
+          "question": "In Figure 1, what is box (4)?",
+          "answer": "Shaped Customer Expectations",
+          "wrong": [
+            "Initial Customer Expectations",
+            "Actual Customer Experience",
+            "Company Designs Customer-Experience System"
+          ],
+          "explanation": "Box 4: Shaped Customer Expectations."
+        },
+        {
+          "question": "In Figure 1, what is the diamond (5)?",
+          "answer": "Actual Customer Experience – the 1st/2nd Moment of Truth",
+          "wrong": [
+            "Initial Customer Expectations",
+            "Company Develops & Communicates Value Proposition",
+            "Shaped Customer Expectations"
+          ],
+          "explanation": "Both (3) and (4) lead into the diamond."
+        },
+        {
+          "question": "In Figure 1, the dashed line loops from the Actual Customer Experience (5) back to…",
+          "answer": "Shaped Customer Expectations (4)",
+          "wrong": [
+            "Initial Customer Expectations (1)",
+            "Company Develops & Communicates Value Proposition (2)",
+            "Company Designs Customer-Experience System (3)"
+          ],
+          "explanation": "The actual experience shapes what the customer expects next time."
+        },
+        {
+          "question": "The process begins with a deep understanding of…",
+          "answer": "customers’ expectations",
+          "wrong": [
+            "industry standards",
+            "suppliers’ resources",
+            "competitors’ prices"
+          ],
+          "explanation": "Step (1) in the process."
+        },
+        {
+          "question": "Managers use insight on expectations and knowledge of the company’s value-added capabilities to create…",
+          "answer": "attractive value propositions",
+          "wrong": [
+            "helpdesk tickets",
+            "industry certifications",
+            "value gaps"
+          ],
+          "explanation": "Step (2) in the process."
+        },
+        {
+          "question": "Which term matches this description? A company’s promises to customers about how it will meet their needs.",
+          "answer": "Value propositions",
+          "wrong": [
+            "Touch points",
+            "Moments of truth",
+            "Value gaps"
+          ],
+          "explanation": "This is the definition of value propositions."
+        },
+        {
+          "question": "Value propositions define what the company must do to earn a customer’s business, which ultimately sets the parameters for designing the company’s…",
+          "answer": "customer-experience system",
+          "wrong": [
+            "network of suppliers",
+            "marketing department",
+            "certification program"
+          ],
+          "explanation": "Step (3) in the process."
+        },
+        {
+          "question": "A company’s value propositions can also shape customer expectations, which influence customer purchase decisions and…",
+          "answer": "how the customers assess the service experience",
+          "wrong": [
+            "how many suppliers the company has",
+            "how the company hires managers",
+            "how industry standards are written"
+          ],
+          "explanation": "Step (4) in the process."
+        },
+        {
+          "question": "A customer touches a company’s value system at various points of the experience when satisfaction emerges. These are called…",
+          "answer": "touch points",
+          "wrong": [
+            "value gaps",
+            "value propositions",
+            "core steps"
+          ],
+          "explanation": "These are touch points."
+        },
+        {
+          "question": "Which phrase was coined to help employees grasp that each touch point is vital?",
+          "answer": "“Moment of truth”",
+          "wrong": [
+            "“Value-in-use”",
+            "“Value proposition”",
+            "“Team chemistry”"
+          ],
+          "explanation": "The phrase “moment of truth.”"
+        },
+        {
+          "question": "Each touch point is vital as it may be the moment that…",
+          "answer": "sets customer impressions of a service forever",
+          "wrong": [
+            "ends the company’s value proposition",
+            "removes customer expectations",
+            "selects the team members"
+          ],
+          "explanation": "This is why it is called the moment of truth."
+        },
+        {
+          "question": "How many types of touch points are there?",
+          "answer": "Two (2)",
+          "wrong": [
+            "Three (3)",
+            "Five (5)",
+            "Six (6)"
+          ],
+          "explanation": "Acquisition and utilization."
+        },
+        {
+          "question": "Which touch point is consistent with the economic concept of value-in-exchange?",
+          "answer": "Acquisition touch points",
+          "wrong": [
+            "Utilization touch points",
+            "Perception touch points",
+            "Orchestration touch points"
+          ],
+          "explanation": "Acquisition = value-in-exchange."
+        },
+        {
+          "question": "Which touch point happens as customers learn about the services/products and make purchase decisions?",
+          "answer": "Acquisition touch points",
+          "wrong": [
+            "Utilization touch points",
+            "Second moment of truth",
+            "Team cohesion"
+          ],
+          "explanation": "This is acquisition."
+        },
+        {
+          "question": "When making networking plans for an IT (Information Technology) infrastructure, comparing alternative services based on installation and costs before purchasing is an example of…",
+          "answer": "acquisition touch points",
+          "wrong": [
+            "utilization touch points",
+            "a communication gap",
+            "team cohesion"
+          ],
+          "explanation": "The comparison happens before the purchase."
+        },
+        {
+          "question": "Which touch point is the equivalent of value-in-use?",
+          "answer": "Utilization touch points",
+          "wrong": [
+            "Acquisition touch points",
+            "Specification touch points",
+            "Knowledge touch points"
+          ],
+          "explanation": "Utilization = value-in-use."
+        },
+        {
+          "question": "Which touch point occurs as the service is experienced?",
+          "answer": "Utilization touch points",
+          "wrong": [
+            "Acquisition touch points",
+            "Value proposition",
+            "Initial expectation"
+          ],
+          "explanation": "This is utilization."
+        },
+        {
+          "question": "Networks are installed and are performing based on the promised conditions. This exemplifies…",
+          "answer": "utilization touch points",
+          "wrong": [
+            "acquisition touch points",
+            "a performance gap",
+            "a knowledge gap"
+          ],
+          "explanation": "The service is being experienced."
+        },
+        {
+          "question": "The first moment of truth happens when…",
+          "answer": "a customer places a service or product in their cart in a store or website store",
+          "wrong": [
+            "a customer files a complaint after using the service",
+            "a company selects its team members",
+            "a manager writes operational standards"
+          ],
+          "explanation": "The first moment of truth."
+        },
+        {
+          "question": "If the customer’s experience is greater than or meets their expectations…",
+          "answer": "satisfaction emerges",
+          "wrong": [
+            "dissatisfaction emerges",
+            "a value gap emerges",
+            "complaints are more likely"
+          ],
+          "explanation": "Compliments can arise and re-purchase is more likely."
+        },
+        {
+          "question": "When satisfaction emerges, customers are more likely to…",
+          "answer": "re-purchase",
+          "wrong": [
+            "complain",
+            "avoid the company",
+            "lower the price"
+          ],
+          "explanation": "Also, compliments can arise."
+        },
+        {
+          "question": "If the customer’s experience does not meet their expectations…",
+          "answer": "dissatisfaction emerges and complaints are more likely",
+          "wrong": [
+            "satisfaction emerges and compliments arise",
+            "customers are more likely to re-purchase",
+            "team cohesion is built"
+          ],
+          "explanation": "They would be less likely to re-purchase."
+        },
+        {
+          "question": "The customer’s experience with the service or product, leading to satisfaction or dissatisfaction, is the…",
+          "answer": "second moment of truth",
+          "wrong": [
+            "first moment of truth",
+            "acquisition touch point",
+            "initial customer expectation"
+          ],
+          "explanation": "This is the second moment of truth."
+        },
+        {
+          "question": "Which term matches this description? A skill that allows companies to bring network resources together.",
+          "answer": "Orchestration",
+          "wrong": [
+            "Cohesion",
+            "Acquisition",
+            "Perception"
+          ],
+          "explanation": "This is orchestration."
+        },
+        {
+          "question": "Companies rely on a network of suppliers, service providers, and customers for the necessary skills to achieve the company’s…",
+          "answer": "value proposition",
+          "wrong": [
+            "value gap",
+            "compliance rule",
+            "industry standard"
+          ],
+          "explanation": "No company has enough resources and skills alone."
+        },
+        {
+          "question": "How many core steps does orchestration have?",
+          "answer": "Three (3)",
+          "wrong": [
+            "Two (2)",
+            "Five (5)",
+            "Six (6)"
+          ],
+          "explanation": "Selecting members, assigning roles, building cohesion."
+        },
+        {
+          "question": "Which is NOT a core step of orchestration?",
+          "answer": "Measuring the Perception Gap",
+          "wrong": [
+            "Selecting Team Members",
+            "Assigning Team Roles",
+            "Building Team Cohesion"
+          ],
+          "explanation": "The three steps are selecting, assigning and building cohesion."
+        },
+        {
+          "question": "How and how well the core steps are executed is determined by the company’s orchestration skills and…",
+          "answer": "the skills or resources of each member",
+          "wrong": [
+            "the number of touch points",
+            "the price of the service",
+            "the customers’ word of mouth"
+          ],
+          "explanation": "Both matter."
+        },
+        {
+          "question": "Which core step of orchestration is identifying the right people with key resources to participate as members?",
+          "answer": "Selecting Team Members",
+          "wrong": [
+            "Assigning Team Roles",
+            "Building Team Cohesion",
+            "Designing the customer-experience system"
+          ],
+          "explanation": "The first core step."
+        },
+        {
+          "question": "Which step requires extensive scanning and comparative evaluation skills?",
+          "answer": "Selecting Team Members",
+          "wrong": [
+            "Assigning Team Roles",
+            "Building Team Cohesion",
+            "Closing the communication gap"
+          ],
+          "explanation": "Selecting team members."
+        },
+        {
+          "question": "Selecting Team Members needs skills that are largely…",
+          "answer": "analytical and left-brain",
+          "wrong": [
+            "collaborative and right-brain",
+            "creative and artistic",
+            "physical and manual"
+          ],
+          "explanation": "Analytical, left-brain skills."
+        },
+        {
+          "question": "Which step is to assign the right roles and responsibilities to the correct people with expertise?",
+          "answer": "Assigning Team Roles",
+          "wrong": [
+            "Selecting Team Members",
+            "Building Team Cohesion",
+            "Developing the value proposition"
+          ],
+          "explanation": "Each member’s skill must be correctly understood."
+        },
+        {
+          "question": "Which term matches this description? Team members forming a united relationship by working well together.",
+          "answer": "Cohesion",
+          "wrong": [
+            "Orchestration",
+            "Utilization",
+            "Translation"
+          ],
+          "explanation": "This is cohesion."
+        },
+        {
+          "question": "In Building Team Cohesion, investing in ___ by establishing the right relationships should be considered.",
+          "answer": "team chemistry",
+          "wrong": [
+            "more modems",
+            "industry certifications",
+            "marketing"
+          ],
+          "explanation": "Team chemistry."
+        },
+        {
+          "question": "Building Team Cohesion requires careful coaching to get different team members to…",
+          "answer": "want and be able to work together",
+          "wrong": [
+            "work alone",
+            "compete with each other",
+            "choose their own customers"
+          ],
+          "explanation": "It needs coaching."
+        },
+        {
+          "question": "Building Team Cohesion needs strong…",
+          "answer": "right-brain collaboration and creativity skills",
+          "wrong": [
+            "left-brain analytical skills",
+            "scanning and comparative evaluation skills",
+            "traceability and visibility skills"
+          ],
+          "explanation": "Right-brain skills."
+        },
+        {
+          "question": "Who determines service or product satisfaction?",
+          "answer": "Only the customer",
+          "wrong": [
+            "Only the company",
+            "The suppliers",
+            "The team members"
+          ],
+          "explanation": "Only the customer determines satisfaction."
+        },
+        {
+          "question": "Customers only assess the specific experience…",
+          "answer": "after using a service or a product",
+          "wrong": [
+            "before hearing of the service",
+            "when the company designs the system",
+            "when team members are selected"
+          ],
+          "explanation": "Feedback alone cannot replace actual use."
+        },
+        {
+          "question": "Feedback systems are unable to measure when customers have…",
+          "answer": "overestimated the anticipated benefits of their purchased service/product",
+          "wrong": [
+            "used the company’s website",
+            "received an on-time delivery",
+            "paid for the service"
+          ],
+          "explanation": "This is when a value gap emerges."
+        },
+        {
+          "question": "A value gap results in…",
+          "answer": "disappointment and dissatisfaction",
+          "wrong": [
+            "compliments and re-purchase",
+            "team cohesion",
+            "lower operating costs"
+          ],
+          "explanation": "A value gap damages satisfaction."
+        },
+        {
+          "question": "How many value gaps are there?",
+          "answer": "Six (6)",
+          "wrong": [
+            "Three (3)",
+            "Four (4)",
+            "Five (5)"
+          ],
+          "explanation": "There are six value gaps."
+        },
+        {
+          "question": "Value gaps affect customer satisfaction perceptions and damage…",
+          "answer": "buyer/supplier relationships",
+          "wrong": [
+            "network installations",
+            "industry standards",
+            "marketing tools"
+          ],
+          "explanation": "They damage buyer/supplier relationships."
+        },
+        {
+          "question": "Which value gap is the gap between customers’ real expectations and the provider’s understanding or perceptions of those expectations?",
+          "answer": "Knowledge Gap",
+          "wrong": [
+            "Translation/Specification Gap",
+            "Communication Gap",
+            "Perception Gap"
+          ],
+          "explanation": "This is the Knowledge Gap."
+        },
+        {
+          "question": "A customer expects faster Internet speed, but this does not mean the customer wants to buy dozens of modems. This is an example of the…",
+          "answer": "Knowledge Gap",
+          "wrong": [
+            "Performance/Service Delivery Gap",
+            "Communication Gap",
+            "Perception Gap"
+          ],
+          "explanation": "The provider must understand the real expectation."
+        },
+        {
+          "question": "If the ___ is not resolved, additional gaps throughout the design and execution of the customer-experience system are inevitable.",
+          "answer": "Knowledge Gap",
+          "wrong": [
+            "Perception Gap",
+            "Communication Gap",
+            "Satisfaction/Service Quality Gap"
+          ],
+          "explanation": "Managers must accurately assess what customers want."
+        },
+        {
+          "question": "Which value gap emerges when the focus is too intently on industry standards not aligned with customers’ real needs?",
+          "answer": "Translation/Specification Gap",
+          "wrong": [
+            "Knowledge Gap",
+            "Performance/Service Delivery Gap",
+            "Communication Gap"
+          ],
+          "explanation": "This is the Translation/Specification Gap."
+        },
+        {
+          "question": "A company insists its clients acquire four (4) certifications before availing their training services. This is a…",
+          "answer": "Translation/Specification Gap",
+          "wrong": [
+            "Knowledge Gap",
+            "Communication Gap",
+            "Perception Gap"
+          ],
+          "explanation": "Strict compliance could drive consumers away."
+        },
+        {
+          "question": "To avoid the Translation/Specification Gap, accurate insight into customer needs must be understood and translated into the company’s…",
+          "answer": "operational standards",
+          "wrong": [
+            "marketing slogans",
+            "team chemistry",
+            "purchase prices"
+          ],
+          "explanation": "Translate needs into operational standards."
+        },
+        {
+          "question": "Which value gap is poor execution that leads to disappointment even if standards are set appropriately?",
+          "answer": "Performance/Service Delivery Gap",
+          "wrong": [
+            "Translation/Specification Gap",
+            "Knowledge Gap",
+            "Perception Gap"
+          ],
+          "explanation": "This is the Performance/Service Delivery Gap."
+        },
+        {
+          "question": "The norm for on-time delivery is 98%, but a company only delivers 90% of shipments on time. This is a…",
+          "answer": "Performance/Service Delivery Gap",
+          "wrong": [
+            "Communication Gap",
+            "Translation/Specification Gap",
+            "Satisfaction/Service Quality Gap"
+          ],
+          "explanation": "Poor execution against the standard."
+        },
+        {
+          "question": "Because of the Performance/Service Delivery Gap, service systems must be designed for…",
+          "answer": "visibility and traceability",
+          "wrong": [
+            "speed and low cost",
+            "marketing and sales",
+            "certification and compliance"
+          ],
+          "explanation": "Visibility and traceability."
+        },
+        {
+          "question": "To avoid the Performance/Service Delivery Gap, constant effort is necessary in…",
+          "answer": "identifying and removing the root sources of service failure",
+          "wrong": [
+            "adding more certifications",
+            "promising faster support",
+            "buying more modems"
+          ],
+          "explanation": "Remove the root causes of failure."
+        },
+        {
+          "question": "Which value gap emerges when a company overpromises and underdelivers its services?",
+          "answer": "Communication Gap",
+          "wrong": [
+            "Perception Gap",
+            "Knowledge Gap",
+            "Translation/Specification Gap"
+          ],
+          "explanation": "This is the Communication Gap."
+        },
+        {
+          "question": "One way to shape expectations is through…",
+          "answer": "marketing",
+          "wrong": [
+            "traceability",
+            "certifications",
+            "team roles"
+          ],
+          "explanation": "Marketing shapes expectations."
+        },
+        {
+          "question": "An IT (Information Technology) Solution company markets a 24/7 support system, but users are only replied to after a day. This is a…",
+          "answer": "Communication Gap",
+          "wrong": [
+            "Performance/Service Delivery Gap",
+            "Perception Gap",
+            "Knowledge Gap"
+          ],
+          "explanation": "The company overpromises beyond its capabilities."
+        },
+        {
+          "question": "The Communication Gap can easily be resolved by…",
+          "answer": "living up to promises and providing exactly what is included in the purchases",
+          "wrong": [
+            "marketing more services",
+            "requiring more certifications",
+            "ignoring customer feedback"
+          ],
+          "explanation": "Deliver what was promised."
+        },
+        {
+          "question": "Customers often interpret results differently than reality. This is the…",
+          "answer": "Perception Gap",
+          "wrong": [
+            "Knowledge Gap",
+            "Communication Gap",
+            "Translation/Specification Gap"
+          ],
+          "explanation": "This is the Perception Gap."
+        },
+        {
+          "question": "In the Perception Gap, customers sometimes put extra emphasis on…",
+          "answer": "the most recent service, especially if it was a good service",
+          "wrong": [
+            "the first service they ever received",
+            "the company’s certifications",
+            "the number of suppliers"
+          ],
+          "explanation": "This brings pressure to perform at the same level."
+        },
+        {
+          "question": "Emphasis on the most recent good service brings pressure to perform on the same level and, if unmet, can easily…",
+          "answer": "undermine the buyer-supplier relationship",
+          "wrong": [
+            "improve team cohesion",
+            "remove the value gap",
+            "lower customer expectations"
+          ],
+          "explanation": "It can undermine the relationship."
+        },
+        {
+          "question": "To handle the Perception Gap, it is advisable to…",
+          "answer": "do any service with complete dedication that results in success",
+          "wrong": [
+            "worry about failing the user",
+            "stop measuring customer feedback",
+            "overpromise to impress the user"
+          ],
+          "explanation": "Worrying about failing could bring negative results."
+        },
+        {
+          "question": "Which value gap happens when the customer understands the service and expectations are not aligned?",
+          "answer": "Satisfaction/Service Quality Gap",
+          "wrong": [
+            "Perception Gap",
+            "Knowledge Gap",
+            "Communication Gap"
+          ],
+          "explanation": "This is the Satisfaction/Service Quality Gap."
+        },
+        {
+          "question": "Which of these affect customer expectations, according to the Satisfaction/Service Quality Gap?",
+          "answer": "Word of mouth, operating requirements, and past experiences",
+          "wrong": [
+            "Modems, installation, and costs",
+            "Selecting, assigning, and building",
+            "Visibility, traceability, and marketing"
+          ],
+          "explanation": "Companies should know where expectations come from."
+        },
+        {
+          "question": "What is key in the Satisfaction/Service Quality Gap situation?",
+          "answer": "Constant measurement and active communication with customers",
+          "wrong": [
+            "Strict compliance with certifications",
+            "Buying more network equipment",
+            "Marketing a 24/7 support system"
+          ],
+          "explanation": "Measure and communicate."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2521 @@
+{
+  "id": "ias",
+  "name": "Information Assurance and Security (Data Privacy)",
+  "when": "Day 1 (Dec 15), 8:00 AM – 9:15 AM, Room 402",
+  "terms": [
+    {
+      "term": "Prelim",
+      "topic": "Data Privacy",
+      "questions": [
+        {
+          "question": "Personal data is any information from which…",
+          "answer": "the identity of an individual is apparent or can be directly ascertained",
+          "wrong": [
+            "the profit of a company can be computed",
+            "the speed of a network can be measured",
+            "no particular person can ever be traced"
+          ],
+          "explanation": "The identity is apparent or can be directly ascertained by the entity holding the information."
+        },
+        {
+          "question": "Personal data may be information that is…",
+          "answer": "recorded in a material form or not",
+          "wrong": [
+            "recorded in printed form only",
+            "recorded in digital form only",
+            "recorded only inside a database"
+          ],
+          "explanation": "It counts whether it is recorded in a material form or not."
+        },
+        {
+          "question": "Privacy concerns the…",
+          "answer": "collection and use of data about individuals",
+          "wrong": [
+            "speed and storage capacity of computers",
+            "buying and repair of hardware",
+            "design of company websites"
+          ],
+          "explanation": "Privacy concerns the collection and use of data about individuals."
+        },
+        {
+          "question": "Which privacy issue is the responsibility of data collectors to ensure the data is correct?",
+          "answer": "Accuracy",
+          "wrong": [
+            "Property",
+            "Access",
+            "Availability"
+          ],
+          "explanation": "Accuracy: those who collect data must ensure it is correct."
+        },
+        {
+          "question": "Which privacy issue relates to who owns the data?",
+          "answer": "Property",
+          "wrong": [
+            "Accuracy",
+            "Access",
+            "Integrity"
+          ],
+          "explanation": "Property relates to who owns the data."
+        },
+        {
+          "question": "Access, as a privacy issue, is the responsibility to…",
+          "answer": "control who can use the data",
+          "wrong": [
+            "ensure the data is correct",
+            "decide who owns the data",
+            "back up the data daily"
+          ],
+          "explanation": "Those who have data must control who can use it."
+        },
+        {
+          "question": "What do organizations commonly believe about keeping sensitive data secure from hackers?",
+          "answer": "They are automatically compliant with data privacy regulations",
+          "wrong": [
+            "They no longer need firewalls",
+            "They no longer own the data",
+            "They no longer need user authentication"
+          ],
+          "explanation": "This is a common belief, but privacy and security are different."
+        },
+        {
+          "question": "Which statement is correct?",
+          "answer": "Security protects data, and privacy protects the identity",
+          "wrong": [
+            "Privacy protects data, and security protects the identity",
+            "Privacy and security are exactly the same",
+            "Privacy can be addressed without security"
+          ],
+          "explanation": "In other words, security protects data and privacy protects the identity."
+        },
+        {
+          "question": "Privacy concerns are impossible to address without first…",
+          "answer": "employing effective security practices",
+          "wrong": [
+            "publishing all collected data",
+            "removing user authentication",
+            "hiring a website designer"
+          ],
+          "explanation": "Security controls can be met without privacy, but not the other way around."
+        },
+        {
+          "question": "Security is about protecting data from malicious threats, whereas privacy is about…",
+          "answer": "using data responsibly",
+          "wrong": [
+            "deleting all data",
+            "selling data",
+            "storing data faster"
+          ],
+          "explanation": "Privacy is about using data responsibly."
+        },
+        {
+          "question": "Data privacy is a part of which area?",
+          "answer": "Data protection",
+          "wrong": [
+            "Data mining",
+            "Data masking",
+            "Data management"
+          ],
+          "explanation": "It is the part of data protection that deals with the proper handling of data."
+        },
+        {
+          "question": "Which is a focus of data privacy?",
+          "answer": "Rights of individuals and the purpose of data collection and processing",
+          "wrong": [
+            "Blocking attacks using firewalls",
+            "Keeping systems available for business needs",
+            "Limiting access to the network"
+          ],
+          "explanation": "It focuses on rights, purpose, privacy preferences and how organizations govern personal data."
+        },
+        {
+          "question": "An unauthorized or unintentional disclosure of confidential information is a…",
+          "answer": "Data breach",
+          "wrong": [
+            "Cyberattack",
+            "Data masking",
+            "Data mining"
+          ],
+          "explanation": "This is the definition of a data breach."
+        },
+        {
+          "question": "Stealing data by electronic means, including ransomware and hacking, is a…",
+          "answer": "Cyberattack",
+          "wrong": [
+            "Data breach",
+            "Data mining",
+            "Data masking"
+          ],
+          "explanation": "This is the definition of a cyberattack."
+        },
+        {
+          "question": "Which is NOT listed as a tool or technology used to prevent unauthorized access?",
+          "answer": "Privacy policy",
+          "wrong": [
+            "Firewalls",
+            "User authentication",
+            "Network limitations"
+          ],
+          "explanation": "The list: firewalls, user authentication, network limitations and internal security practices."
+        },
+        {
+          "question": "In the Privacy and Security figure, what is in the overlap of the two circles?",
+          "answer": "Protection of personal information",
+          "wrong": [
+            "Data quality",
+            "Confidentiality",
+            "Availability"
+          ],
+          "explanation": "Privacy and security meet in protecting personal information."
+        },
+        {
+          "question": "Which item belongs in the Privacy circle of the figure?",
+          "answer": "Data quality",
+          "wrong": [
+            "Confidentiality",
+            "Integrity",
+            "Availability"
+          ],
+          "explanation": "Privacy: collection, authorised use and disclosure, data quality, access to personal information."
+        },
+        {
+          "question": "What does CIA stand for in the CIA Triad?",
+          "answer": "Confidentiality, Integrity, Availability",
+          "wrong": [
+            "Confidentiality, Information, Access",
+            "Control, Integrity, Authentication",
+            "Confidentiality, Identity, Accuracy"
+          ],
+          "explanation": "These are the three most crucial components of security."
+        },
+        {
+          "question": "The CIA (Confidentiality, Integrity, Availability) Triad is a model designed to guide an organization’s…",
+          "answer": "policies on information security",
+          "wrong": [
+            "marketing and sales plans",
+            "hiring of employees",
+            "financial budgeting"
+          ],
+          "explanation": "It guides policies on information security."
+        },
+        {
+          "question": "Which ensures data is accessed only by authorized individuals?",
+          "answer": "Confidentiality",
+          "wrong": [
+            "Integrity",
+            "Availability",
+            "Property"
+          ],
+          "explanation": "Confidentiality means only authorized access."
+        },
+        {
+          "question": "Which ensures information is reliable as well as accurate?",
+          "answer": "Integrity",
+          "wrong": [
+            "Confidentiality",
+            "Availability",
+            "Access"
+          ],
+          "explanation": "Integrity means reliable and accurate."
+        },
+        {
+          "question": "Which ensures data is accessible to satisfy business needs?",
+          "answer": "Availability",
+          "wrong": [
+            "Integrity",
+            "Confidentiality",
+            "Accuracy"
+          ],
+          "explanation": "Availability means data is available and accessible."
+        },
+        {
+          "question": "Which is one of the three key elements of data privacy?",
+          "answer": "Right of an individual to be left alone and have control over their data",
+          "wrong": [
+            "Right of a company to sell any data it holds",
+            "Making all records public",
+            "Stealing data by electronic means"
+          ],
+          "explanation": "The other two: procedures for proper handling of personal data, and compliance with data protection laws."
+        },
+        {
+          "question": "The process of ingesting, storing, organizing and maintaining an organization’s data is…",
+          "answer": "Data management",
+          "wrong": [
+            "Data masking",
+            "Data mining",
+            "Data breach"
+          ],
+          "explanation": "This is the definition of data management."
+        },
+        {
+          "question": "What is at the heart of privacy?",
+          "answer": "Data management",
+          "wrong": [
+            "Cyberattack",
+            "Data mining",
+            "Ransomware"
+          ],
+          "explanation": "Data management is at the heart of privacy."
+        },
+        {
+          "question": "Information privacy may be applied through…",
+          "answer": "encryption, authentication and data masking",
+          "wrong": [
+            "hacking, ransomware and data mining",
+            "accuracy, property and access",
+            "breach, attack and disclosure"
+          ],
+          "explanation": "Each tries to ensure only authorized access."
+        },
+        {
+          "question": "Protective measures are geared toward preventing…",
+          "answer": "data mining and unauthorized use of personal information",
+          "wrong": [
+            "publishing of privacy policies",
+            "authentication of users",
+            "compliance with data protection laws"
+          ],
+          "explanation": "These are illegal in many parts of the world."
+        },
+        {
+          "question": "All personal data shared over the Internet is subject to privacy issues. This is…",
+          "answer": "Internet privacy",
+          "wrong": [
+            "Financial privacy",
+            "Medical privacy",
+            "Data management"
+          ],
+          "explanation": "Most websites publish a privacy policy on how collected data is used."
+        },
+        {
+          "question": "Which information is particularly sensitive because it may easily be used to commit fraud?",
+          "answer": "Financial information",
+          "wrong": [
+            "Medical information",
+            "Website information",
+            "Public information"
+          ],
+          "explanation": "Financial privacy: it may be used for online or offline fraud."
+        },
+        {
+          "question": "Which records are subject to stringent laws that address user access privileges?",
+          "answer": "Medical records",
+          "wrong": [
+            "Sales records",
+            "Attendance records",
+            "Website records"
+          ],
+          "explanation": "Medical privacy: security and authentication systems are often required by law."
+        },
+        {
+          "question": "Data privacy and data security are often used interchangeably, but…",
+          "answer": "there are distinct differences",
+          "wrong": [
+            "they are legally identical",
+            "only security involves data",
+            "only privacy involves people"
+          ],
+          "explanation": "The differences can be hard to see."
+        },
+        {
+          "question": "Which statement is true?",
+          "answer": "Security controls can be met without meeting privacy considerations",
+          "wrong": [
+            "Privacy concerns can be addressed without any security practices",
+            "Meeting security controls always satisfies all privacy concerns",
+            "Privacy and security never deal with the same information"
+          ],
+          "explanation": "The reverse is not true: privacy needs security."
+        },
+        {
+          "question": "Privacy and security come down to which data is protected, how, from whom and…",
+          "answer": "who is responsible for the protection",
+          "wrong": [
+            "how much the data can be sold for",
+            "how large the database is",
+            "how fast the data is sent"
+          ],
+          "explanation": "Responsibility is part of both."
+        },
+        {
+          "question": "Data security measures aim to prevent third parties from…",
+          "answer": "unauthorized access to digital data",
+          "wrong": [
+            "reading published privacy policies",
+            "giving consent to data collection",
+            "complying with data protection laws"
+          ],
+          "explanation": "Also unauthorized alteration, deletion or disclosure."
+        },
+        {
+          "question": "Which belongs in the Security circle of the figure?",
+          "answer": "Availability",
+          "wrong": [
+            "Data quality",
+            "Access to personal information",
+            "Collection of personal information"
+          ],
+          "explanation": "Security: confidentiality, integrity, availability."
+        },
+        {
+          "question": "Which is a key element of data privacy?",
+          "answer": "Compliance with data protection laws",
+          "wrong": [
+            "Selling of personal data",
+            "Speed of data processing",
+            "Size of data storage"
+          ],
+          "explanation": "It is one of the three key elements."
+        },
+        {
+          "question": "What do most websites publish to explain the intended use of collected data?",
+          "answer": "A privacy policy",
+          "wrong": [
+            "A firewall rule",
+            "A breach notice",
+            "A traffic analysis"
+          ],
+          "explanation": "This falls under Internet privacy."
+        },
+        {
+          "question": "Data privacy focuses on how to collect, process, share, archive and ___ data under the law.",
+          "answer": "delete",
+          "wrong": [
+            "sell",
+            "duplicate",
+            "expose"
+          ],
+          "explanation": "Collect, process, share, archive and delete."
+        },
+        {
+          "question": "How many primary privacy issues are there?",
+          "answer": "Three",
+          "wrong": [
+            "Two",
+            "Four",
+            "Five"
+          ],
+          "explanation": "Accuracy, property and access."
+        },
+        {
+          "question": "Which is NOT one of the three primary privacy issues?",
+          "answer": "Availability",
+          "wrong": [
+            "Accuracy",
+            "Property",
+            "Access"
+          ],
+          "explanation": "The three are accuracy, property and access."
+        },
+        {
+          "question": "Data privacy deals with the proper handling of data, with the focus on…",
+          "answer": "compliance with data protection regulations",
+          "wrong": [
+            "increasing the speed of networks",
+            "selling data for profit",
+            "designing company websites"
+          ],
+          "explanation": "Focus: compliance with data protection regulations."
+        },
+        {
+          "question": "Data privacy focuses on the rights of individuals, the purpose of data collection and processing, ___, and the way organizations govern the personal data of data subjects.",
+          "answer": "privacy preferences",
+          "wrong": [
+            "firewall settings",
+            "network limitations",
+            "hardware costs"
+          ],
+          "explanation": "Privacy preferences."
+        },
+        {
+          "question": "Which term refers to the set of standards and safeguards an organization uses to prevent any third party from gaining unauthorized access to digital data?",
+          "answer": "Data security",
+          "wrong": [
+            "Data management",
+            "Data masking",
+            "Data mining"
+          ],
+          "explanation": "This is data security."
+        },
+        {
+          "question": "Data security focuses on the protection of data from malicious attacks and prevents the exploitation of…",
+          "answer": "stolen data",
+          "wrong": [
+            "published privacy policies",
+            "consented data",
+            "public records"
+          ],
+          "explanation": "Such as data breach and cyberattack."
+        },
+        {
+          "question": "In the Privacy and Security figure, “using and disclosing personal information in authorised manner” belongs to the…",
+          "answer": "Privacy circle",
+          "wrong": [
+            "Security circle",
+            "CIA (Confidentiality, Integrity, Availability) Triad only",
+            "Data breach list"
+          ],
+          "explanation": "It is in the Privacy circle."
+        },
+        {
+          "question": "In the Privacy and Security figure, “data is available for use when it is needed” describes…",
+          "answer": "Availability",
+          "wrong": [
+            "Integrity",
+            "Confidentiality",
+            "Data quality"
+          ],
+          "explanation": "Availability, in the Security circle."
+        },
+        {
+          "question": "In the CIA (Confidentiality, Integrity, Availability) Triad figure, what is in the middle of the triangle?",
+          "answer": "Information Security",
+          "wrong": [
+            "Data Privacy",
+            "Data Management",
+            "Protection of personal information"
+          ],
+          "explanation": "Information Security is in the middle."
+        },
+        {
+          "question": "In the CIA (Confidentiality, Integrity, Availability) Triad figure, which element is at the top (number 1)?",
+          "answer": "Confidentiality",
+          "wrong": [
+            "Integrity",
+            "Availability",
+            "Accountability"
+          ],
+          "explanation": "1 Confidentiality, 2 Integrity, 3 Availability."
+        },
+        {
+          "question": "How many key elements does data privacy encompass?",
+          "answer": "Three",
+          "wrong": [
+            "Two",
+            "Five",
+            "Seven"
+          ],
+          "explanation": "Three key elements."
+        },
+        {
+          "question": "Which is a key element of data privacy about personal data?",
+          "answer": "Procedures for proper handling, processing, collecting, and sharing of personal data",
+          "wrong": [
+            "Procedures for selling personal data to third parties",
+            "Procedures for publishing all personal data",
+            "Procedures for repairing computer hardware"
+          ],
+          "explanation": "One of the three key elements."
+        },
+        {
+          "question": "___ is a vague concept and can encompass such a wide range of information.",
+          "answer": "Data",
+          "wrong": [
+            "Firewall",
+            "Ransomware",
+            "Authentication"
+          ],
+          "explanation": "“Data is a vague concept.”"
+        },
+        {
+          "question": "Information privacy is considered an important aspect of…",
+          "answer": "information sharing",
+          "wrong": [
+            "hardware repair",
+            "website design",
+            "product marketing"
+          ],
+          "explanation": "An important aspect of information sharing."
+        },
+        {
+          "question": "With the advancement of the digital age, personal information vulnerabilities have…",
+          "answer": "increased",
+          "wrong": [
+            "decreased",
+            "disappeared",
+            "stayed the same"
+          ],
+          "explanation": "They have increased."
+        },
+        {
+          "question": "Encryption, authentication, and data masking each attempt to ensure that information is available only to…",
+          "answer": "those with authorized access",
+          "wrong": [
+            "anyone on the Internet",
+            "the website’s visitors",
+            "third parties"
+          ],
+          "explanation": "Authorized access only."
+        },
+        {
+          "question": "As more data protection regulation grows worldwide, global privacy requirements and demands will…",
+          "answer": "expand and change",
+          "wrong": [
+            "disappear",
+            "stay exactly the same",
+            "apply to one country only"
+          ],
+          "explanation": "They will expand and change."
+        },
+        {
+          "question": "Data mining and the unauthorized use of personal information are ___ in many parts of the world.",
+          "answer": "illegal",
+          "wrong": [
+            "required",
+            "encouraged",
+            "free of regulation"
+          ],
+          "explanation": "They are illegal."
+        },
+        {
+          "question": "Which is NOT one of the data types that information privacy relates to in the handout?",
+          "answer": "Social media privacy",
+          "wrong": [
+            "Internet privacy",
+            "Financial privacy",
+            "Medical privacy"
+          ],
+          "explanation": "The three are Internet, financial and medical privacy."
+        },
+        {
+          "question": "By law, what are often required for individuals that process and store medical records?",
+          "answer": "Security and authentication systems",
+          "wrong": [
+            "Privacy policies on social media",
+            "Data-mining tools",
+            "Marketing agreements"
+          ],
+          "explanation": "Medical privacy."
+        }
+      ]
+    },
+    {
+      "term": "Midterm",
+      "topic": "Security Attacks",
+      "questions": [
+        {
+          "question": "Security objectives are goals and constraints that affect the…",
+          "answer": "confidentiality, integrity and availability of your data and application",
+          "wrong": [
+            "price, speed and size of your application",
+            "design, color and layout of your application",
+            "hiring, training and payroll of your staff"
+          ],
+          "explanation": "Identifying them is the first step to help ensure application security."
+        },
+        {
+          "question": "Which two concepts are added to the CIA (Confidentiality, Integrity, Availability) triad in the Security Objectives figure?",
+          "answer": "Authenticity and accountability",
+          "wrong": [
+            "Accuracy and access",
+            "Authentication and property",
+            "Access control and nonrepudiation"
+          ],
+          "explanation": "The five objectives: confidentiality, integrity, authenticity, availability, accountability."
+        },
+        {
+          "question": "Which term matches this description? Information is not made available or disclosed to unauthorized individuals, entities or processes.",
+          "answer": "Confidentiality",
+          "wrong": [
+            "Integrity",
+            "Availability",
+            "Accountability"
+          ],
+          "explanation": "Also known as data confidentiality."
+        },
+        {
+          "question": "A loss of confidentiality is…",
+          "answer": "the unauthorized disclosure of information",
+          "wrong": [
+            "the unauthorized modification of information",
+            "the disruption of access to information",
+            "the tracing of actions to an entity"
+          ],
+          "explanation": "Confidentiality is lost when information is disclosed without authorization."
+        },
+        {
+          "question": "A loss of data integrity is…",
+          "answer": "the unauthorized modification or destruction of information",
+          "wrong": [
+            "the unauthorized disclosure of information",
+            "the disruption of access to a system",
+            "the denial of a sent message"
+          ],
+          "explanation": "Data and programs should change only in a specified and authorized manner."
+        },
+        {
+          "question": "Which term matches this description? A system performs its intended function unimpaired and free from unauthorized manipulation.",
+          "answer": "System integrity",
+          "wrong": [
+            "Data integrity",
+            "Availability",
+            "Authenticity"
+          ],
+          "explanation": "This is the second concept under integrity."
+        },
+        {
+          "question": "A loss of availability is…",
+          "answer": "the disruption of access to or use of information or an information system",
+          "wrong": [
+            "the unauthorized disclosure of information",
+            "the unauthorized alteration of data",
+            "the impersonation of another entity"
+          ],
+          "explanation": "Availability means service is not denied to authorized users."
+        },
+        {
+          "question": "Which term matches this description? The property of being genuine and able to be verified and trusted.",
+          "answer": "Authenticity",
+          "wrong": [
+            "Accountability",
+            "Confidentiality",
+            "Availability"
+          ],
+          "explanation": "It verifies users are who they say they are and inputs come from a trusted source."
+        },
+        {
+          "question": "Which goal requires actions of an entity to be traced uniquely to that entity?",
+          "answer": "Accountability",
+          "wrong": [
+            "Authenticity",
+            "Integrity",
+            "Access control"
+          ],
+          "explanation": "It supports nonrepudiation, deterrence, fault isolation and legal action."
+        },
+        {
+          "question": "Why must systems keep records of their activities?",
+          "answer": "To permit later forensic analysis and aid in transaction disputes",
+          "wrong": [
+            "To make the network faster",
+            "To encrypt messages",
+            "To overload attackers with data"
+          ],
+          "explanation": "Security breaches must be traceable to a responsible party."
+        },
+        {
+          "question": "Any action that compromises the security of information owned by an organization is a…",
+          "answer": "security attack",
+          "wrong": [
+            "security service",
+            "security mechanism",
+            "security objective"
+          ],
+          "explanation": "This is the definition of a security attack."
+        },
+        {
+          "question": "Which term matches this description? A process designed to detect, prevent or recover from a security attack.",
+          "answer": "Security mechanism",
+          "wrong": [
+            "Security attack",
+            "Security objective",
+            "Traffic analysis"
+          ],
+          "explanation": "Mechanisms are used to implement security services."
+        },
+        {
+          "question": "Security services are intended to…",
+          "answer": "counter security attacks by using security mechanisms",
+          "wrong": [
+            "replace all security mechanisms",
+            "monitor users’ private messages",
+            "degrade network performance"
+          ],
+          "explanation": "They enhance the security of data processing systems and information transfers."
+        },
+        {
+          "question": "Which is a passive attack?",
+          "answer": "Traffic analysis",
+          "wrong": [
+            "Replay",
+            "Masquerade",
+            "Denial of service"
+          ],
+          "explanation": "Passive attacks: release of message contents and traffic analysis."
+        },
+        {
+          "question": "Which is an active attack?",
+          "answer": "Replay",
+          "wrong": [
+            "Traffic analysis",
+            "Release of message contents",
+            "Eavesdropping"
+          ],
+          "explanation": "Active attacks: replay, masquerade, modification of messages, denial of service."
+        },
+        {
+          "question": "Which term matches this description? An attacker intercepts unencrypted email or a phone call for sensitive information.",
+          "answer": "Release of message contents",
+          "wrong": [
+            "Traffic analysis",
+            "Masquerade",
+            "Data modification"
+          ],
+          "explanation": "It monitors an unprotected communication medium."
+        },
+        {
+          "question": "Which term matches this description? An attacker monitors channels to collect identities, locations and types of encryption used.",
+          "answer": "Traffic analysis",
+          "wrong": [
+            "Release of message contents",
+            "Replay",
+            "Denial of service"
+          ],
+          "explanation": "This is traffic analysis."
+        },
+        {
+          "question": "Why are passive attacks very difficult to detect?",
+          "answer": "They do not involve any alteration of the data",
+          "wrong": [
+            "They disable the whole network",
+            "They create false data",
+            "They always use a valid password"
+          ],
+          "explanation": "Messages are sent and received normally."
+        },
+        {
+          "question": "What is the best way to prevent a passive attack?",
+          "answer": "Strong network encryption",
+          "wrong": [
+            "Overloading the network",
+            "Disabling the audit service",
+            "Retransmitting every message"
+          ],
+          "explanation": "Encrypt at the sender’s end and decode at the receiver’s end."
+        },
+        {
+          "question": "Which term matches this description? One entity pretends to be a different entity.",
+          "answer": "Masquerade",
+          "wrong": [
+            "Replay",
+            "Traffic analysis",
+            "Data modification"
+          ],
+          "explanation": "It usually includes another form of active attack."
+        },
+        {
+          "question": "Which term matches this description? Passive capture of a data unit and its retransmission to produce an unauthorized effect.",
+          "answer": "Replay",
+          "wrong": [
+            "Masquerade",
+            "Denial of service",
+            "Release of message contents"
+          ],
+          "explanation": "Capture, then send again."
+        },
+        {
+          "question": "“Allow Kit Estrada to read Accounts” is changed to “Allow Fred Brown to read Accounts.” This is…",
+          "answer": "data modification",
+          "wrong": [
+            "replay",
+            "traffic analysis",
+            "denial of service"
+          ],
+          "explanation": "Part of a legitimate message is altered."
+        },
+        {
+          "question": "Which term matches this description? Disabling a network or overloading it with messages to degrade performance.",
+          "answer": "Denial of service",
+          "wrong": [
+            "Masquerade",
+            "Replay",
+            "Traffic analysis"
+          ],
+          "explanation": "It prevents or inhibits normal use of communication facilities."
+        },
+        {
+          "question": "Which service assures the recipient that a message is from the source it claims?",
+          "answer": "Authentication",
+          "wrong": [
+            "Access control",
+            "Data confidentiality",
+            "Availability service"
+          ],
+          "explanation": "Authentication ensures communication is authentic."
+        },
+        {
+          "question": "Which term matches this description? The ability to limit and control access to host systems and applications.",
+          "answer": "Access control",
+          "wrong": [
+            "Authentication",
+            "Nonrepudiation",
+            "Data integrity"
+          ],
+          "explanation": "Each entity must first be identified or authenticated."
+        },
+        {
+          "question": "Which service protects transmitted data from passive attacks?",
+          "answer": "Data confidentiality",
+          "wrong": [
+            "Data integrity",
+            "Nonrepudiation",
+            "Availability service"
+          ],
+          "explanation": "The broadest form protects all user data between two users over a period."
+        },
+        {
+          "question": "Which service ensures messages are received as sent, with no duplication, insertion or reordering?",
+          "answer": "Data integrity",
+          "wrong": [
+            "Data confidentiality",
+            "Access control",
+            "Authentication"
+          ],
+          "explanation": "It also covers modification and replays."
+        },
+        {
+          "question": "Which service prevents a sender or receiver from denying a transmitted message?",
+          "answer": "Nonrepudiation",
+          "wrong": [
+            "Authentication",
+            "Access control",
+            "Data integrity"
+          ],
+          "explanation": "Both sides can prove the message was sent or received."
+        },
+        {
+          "question": "Which term matches this description? A system is accessible and usable upon demand by an authorized entity.",
+          "answer": "Availability service",
+          "wrong": [
+            "Access control",
+            "Authentication",
+            "Data integrity"
+          ],
+          "explanation": "It provides services according to system design whenever users request them."
+        },
+        {
+          "question": "In the client/server figure, which diagram shows normal flow?",
+          "answer": "Client and server talk directly with no attacker",
+          "wrong": [
+            "The attacker listens to the client–server line",
+            "Only the attacker reaches the server",
+            "The attacker sends a captured message again"
+          ],
+          "explanation": "The others show passive and active attacks."
+        },
+        {
+          "question": "What does OSI stand for?",
+          "answer": "Open Systems Interconnection",
+          "wrong": [
+            "Online Security Information",
+            "Organized System Integrity",
+            "Open Security Internet"
+          ],
+          "explanation": "OSI (Open Systems Interconnection) Security Architecture."
+        },
+        {
+          "question": "The OSI (Open Systems Interconnection) security architecture helps managers by…",
+          "answer": "organizing the task of providing security",
+          "wrong": [
+            "removing the need for security",
+            "setting employee salaries",
+            "increasing network speed"
+          ],
+          "explanation": "It defines a general security architecture."
+        },
+        {
+          "question": "Integrity covers which two concepts?",
+          "answer": "Data integrity and system integrity",
+          "wrong": [
+            "Data privacy and system privacy",
+            "User integrity and network integrity",
+            "Authenticity and accountability"
+          ],
+          "explanation": "Two related concepts."
+        },
+        {
+          "question": "Which term matches this description? Data and programs are changed only in a specified and authorized manner.",
+          "answer": "Data integrity",
+          "wrong": [
+            "System integrity",
+            "Confidentiality",
+            "Availability"
+          ],
+          "explanation": "Covers stored data and transmitted packets."
+        },
+        {
+          "question": "Because truly secure systems are not yet achievable, it must be possible to…",
+          "answer": "trace a breach to a responsible party",
+          "wrong": [
+            "prevent every attack forever",
+            "delete all activity records",
+            "deny service to all users"
+          ],
+          "explanation": "This is why accountability matters."
+        },
+        {
+          "question": "Which is NOT one of the six security services?",
+          "answer": "Traffic analysis",
+          "wrong": [
+            "Access control",
+            "Nonrepudiation",
+            "Authentication"
+          ],
+          "explanation": "Traffic analysis is a passive attack."
+        },
+        {
+          "question": "The goal of a passive attacker is to…",
+          "answer": "obtain information being transmitted",
+          "wrong": [
+            "modify stored data",
+            "create false data",
+            "disable the network"
+          ],
+          "explanation": "It is like eavesdropping."
+        },
+        {
+          "question": "Active attacks involve…",
+          "answer": "modification of data or creation of false data",
+          "wrong": [
+            "listening without any alteration",
+            "only monitoring traffic patterns",
+            "encrypting messages for the sender"
+          ],
+          "explanation": "Stored or transmitted data."
+        },
+        {
+          "question": "Which term matches this description? Messages are delayed or reordered to produce an unauthorized effect.",
+          "answer": "Data modification",
+          "wrong": [
+            "Release of message contents",
+            "Traffic analysis",
+            "Masquerade"
+          ],
+          "explanation": "Part of data modification."
+        },
+        {
+          "question": "Which term matches this description? An entity suppresses all messages directed to the security audit service.",
+          "answer": "Denial of service",
+          "wrong": [
+            "Traffic analysis",
+            "Replay",
+            "Masquerade"
+          ],
+          "explanation": "A denial of service with a specific target."
+        },
+        {
+          "question": "Which term matches this description? An entity with few privileges gains more by impersonating one that has them.",
+          "answer": "Masquerade",
+          "wrong": [
+            "Traffic analysis",
+            "Denial of service",
+            "Release of message contents"
+          ],
+          "explanation": "Pretending to be another entity."
+        },
+        {
+          "question": "In the client/server figure, the attacker only listens to the line. This is…",
+          "answer": "a passive attack",
+          "wrong": [
+            "a denial of service",
+            "a data modification",
+            "a masquerade"
+          ],
+          "explanation": "Eavesdropping or traffic analysis."
+        },
+        {
+          "question": "The identification of ___ is the first step you can take to help ensure the security of your application.",
+          "answer": "security objectives",
+          "wrong": [
+            "security attacks",
+            "security mechanisms",
+            "security services"
+          ],
+          "explanation": "Identify security objectives first."
+        },
+        {
+          "question": "In the Security Objectives figure, what is at the centre of the pentagon?",
+          "answer": "Information and Network Security",
+          "wrong": [
+            "Security Attacks",
+            "Access control",
+            "Traffic analysis"
+          ],
+          "explanation": "Five objectives surround it."
+        },
+        {
+          "question": "Which term matches this description? Ensures that systems work promptly and the service is not denied to authorized users.",
+          "answer": "Availability",
+          "wrong": [
+            "Integrity",
+            "Confidentiality",
+            "Accountability"
+          ],
+          "explanation": "This is availability."
+        },
+        {
+          "question": "Which term matches this description? Confidence in the validity of a transmission, a message, or a message originator.",
+          "answer": "Authenticity",
+          "wrong": [
+            "Accountability",
+            "Availability",
+            "Confidentiality"
+          ],
+          "explanation": "Part of authenticity."
+        },
+        {
+          "question": "Which is supported by accountability?",
+          "answer": "Nonrepudiation, deterrence, fault isolation, intrusion detection and prevention, and after-action recovery and legal action",
+          "wrong": [
+            "Encryption, compression, and formatting",
+            "Replay, masquerade, and denial of service",
+            "Release of message contents and traffic analysis"
+          ],
+          "explanation": "Accountability supports these."
+        },
+        {
+          "question": "The security architecture for OSI (Open Systems Interconnection) defines a general security architecture that is useful to…",
+          "answer": "managers",
+          "wrong": [
+            "attackers",
+            "website visitors",
+            "hardware vendors"
+          ],
+          "explanation": "It organizes the task of providing security."
+        },
+        {
+          "question": "This standardized OSI (Open Systems Interconnection) architecture defines security…",
+          "answer": "requirements",
+          "wrong": [
+            "budgets",
+            "salaries",
+            "attacks"
+          ],
+          "explanation": "It defines security requirements."
+        },
+        {
+          "question": "Security attacks attempt to gain unauthorized access to information resources or services, or to…",
+          "answer": "cause harm or damage to information systems",
+          "wrong": [
+            "improve the performance of systems",
+            "keep records of system activities",
+            "authenticate users"
+          ],
+          "explanation": "What attacks attempt to do."
+        },
+        {
+          "question": "Which term matches this description? Technical tools and techniques that are used to implement security services.",
+          "answer": "Security mechanisms",
+          "wrong": [
+            "Security attacks",
+            "Security objectives",
+            "Security requirements"
+          ],
+          "explanation": "This is the definition of security mechanisms."
+        },
+        {
+          "question": "How many types of passive attacks are there?",
+          "answer": "Two",
+          "wrong": [
+            "Three",
+            "Four",
+            "Six"
+          ],
+          "explanation": "Release of message contents and traffic analysis."
+        },
+        {
+          "question": "In a passive attack, neither the sender nor the receiver is aware that…",
+          "answer": "a third party has read the messages or observed the traffic pattern",
+          "wrong": [
+            "the message was encrypted",
+            "the network is disabled",
+            "the data was destroyed"
+          ],
+          "explanation": "Traffic is sent and received normally."
+        },
+        {
+          "question": "To prevent a passive attack, the original message should be encrypted at the sender’s end and ___ at the receiver’s end.",
+          "answer": "decoded",
+          "wrong": [
+            "deleted",
+            "replayed",
+            "delayed"
+          ],
+          "explanation": "Decoded into an understandable language."
+        },
+        {
+          "question": "How many categories of active attacks are there?",
+          "answer": "Four",
+          "wrong": [
+            "Two",
+            "Five",
+            "Six"
+          ],
+          "explanation": "Replay, masquerade, modification of messages, denial of service."
+        },
+        {
+          "question": "Which attack usually includes one of the other forms of active attack?",
+          "answer": "Masquerade",
+          "wrong": [
+            "Traffic analysis",
+            "Release of message contents",
+            "Eavesdropping"
+          ],
+          "explanation": "This is a masquerade attack."
+        },
+        {
+          "question": "Authentication sequences can be captured and ___ after a valid authentication sequence has taken place.",
+          "answer": "replayed",
+          "wrong": [
+            "encrypted",
+            "deleted",
+            "audited"
+          ],
+          "explanation": "This lets an entity obtain extra privileges."
+        },
+        {
+          "question": "Which term matches this description? Prevents or inhibits the normal use or management of communication facilities.",
+          "answer": "Denial-of-service attack",
+          "wrong": [
+            "Replay",
+            "Masquerade",
+            "Traffic analysis"
+          ],
+          "explanation": "This is denial of service."
+        },
+        {
+          "question": "In the client/server figure, the attacker sits between client and server, and both talk to the attacker instead of each other. This is…",
+          "answer": "an active attack (masquerade, data modification)",
+          "wrong": [
+            "a passive attack (eavesdrop)",
+            "normal flow",
+            "a passive attack (traffic analysis)"
+          ],
+          "explanation": "Diagram (c)."
+        },
+        {
+          "question": "In the client/server figure, only the attacker reaches the server and the client is cut off. Which attack is included in this diagram?",
+          "answer": "Denial of service",
+          "wrong": [
+            "Traffic analysis",
+            "Release of message contents",
+            "Eavesdropping"
+          ],
+          "explanation": "Diagram (d): masquerade, data modification, denial of service."
+        },
+        {
+          "question": "In the client/server figure, the attacker listens to the line, then sends the captured message to the server again. This is…",
+          "answer": "replay",
+          "wrong": [
+            "normal flow",
+            "traffic analysis",
+            "release of message contents"
+          ],
+          "explanation": "Diagram (e)."
+        },
+        {
+          "question": "To achieve access control, each entity trying to gain access must first be…",
+          "answer": "identified or authenticated",
+          "wrong": [
+            "disconnected",
+            "encrypted",
+            "replayed"
+          ],
+          "explanation": "So access rights can be tailored to the individual."
+        },
+        {
+          "question": "The broadest data confidentiality service protects…",
+          "answer": "all user data transmitted between two users over a period",
+          "wrong": [
+            "only one field of a single message",
+            "only the sender’s password",
+            "only stored files"
+          ],
+          "explanation": "This is the broadest service."
+        },
+        {
+          "question": "Data integrity ensures that information is modified only in appropriate ways by…",
+          "answer": "persons authorized to change it",
+          "wrong": [
+            "anyone on the network",
+            "the receiver only",
+            "unauthorized entities"
+          ],
+          "explanation": "Authorized persons only."
+        },
+        {
+          "question": "When a message is sent, nonrepudiation lets the receiver prove that…",
+          "answer": "the alleged sender sent the message",
+          "wrong": [
+            "the message was never sent",
+            "the network was overloaded",
+            "the message was encrypted"
+          ],
+          "explanation": "The sender cannot deny it."
+        },
+        {
+          "question": "When a message is received, nonrepudiation lets the sender prove that…",
+          "answer": "the alleged receiver received the message",
+          "wrong": [
+            "the message was modified",
+            "the receiver is unauthorized",
+            "the message was delayed"
+          ],
+          "explanation": "The receiver cannot deny it."
+        },
+        {
+          "question": "How many security services are shown in the Services figure?",
+          "answer": "Six",
+          "wrong": [
+            "Four",
+            "Five",
+            "Seven"
+          ],
+          "explanation": "Authentication, Access control, Data confidentiality, Data integrity, Nonrepudiation, Availability service."
+        }
+      ]
+    },
+    {
+      "term": "Prefinal",
+      "topic": "Risk Assessment and Privacy Awareness",
+      "questions": [
+        {
+          "question": "The objective of risk assessment is to help executives…",
+          "answer": "determine an appropriate security budget and implement controls that optimize protection",
+          "wrong": [
+            "remove all security spending",
+            "hire more IT (Information Technology) users",
+            "publish the organization’s assets"
+          ],
+          "explanation": "Controls are implemented within that budget."
+        },
+        {
+          "question": "“What are you trying to protect?” refers to…",
+          "answer": "Asset",
+          "wrong": [
+            "Threat",
+            "Vulnerability",
+            "Controls"
+          ],
+          "explanation": "This is the asset question in the risk method figure."
+        },
+        {
+          "question": "“What could happen to cause harm?” refers to…",
+          "answer": "Threat",
+          "wrong": [
+            "Asset",
+            "Vulnerability",
+            "Controls"
+          ],
+          "explanation": "This is the threat question."
+        },
+        {
+          "question": "“How could a threat action occur?” refers to…",
+          "answer": "Vulnerability",
+          "wrong": [
+            "Threat",
+            "Impact",
+            "Asset"
+          ],
+          "explanation": "This is the vulnerability question."
+        },
+        {
+          "question": "“What is currently reducing the risk?” refers to…",
+          "answer": "Controls",
+          "wrong": [
+            "Likelihood",
+            "Asset",
+            "Threat"
+          ],
+          "explanation": "This is the controls question."
+        },
+        {
+          "question": "In the risk method figure, the level of risk comes from…",
+          "answer": "impact and likelihood",
+          "wrong": [
+            "assets and employees",
+            "awareness and culture",
+            "budget and certification"
+          ],
+          "explanation": "Loss magnitude (impact) and loss event frequency (likelihood)."
+        },
+        {
+          "question": "In the figure, the effectiveness of controls feeds into…",
+          "answer": "Likelihood",
+          "wrong": [
+            "Impact",
+            "Asset value",
+            "Threat severity"
+          ],
+          "explanation": "Controls affect how likely the threat action is."
+        },
+        {
+          "question": "Which term matches this description? An item of value to the achievement of organizational mission or business objectives.",
+          "answer": "Asset",
+          "wrong": [
+            "Threat",
+            "Security control",
+            "Impact"
+          ],
+          "explanation": "It may be data, a device or another component."
+        },
+        {
+          "question": "Which term matches this description? Any circumstance or event with the potential to adversely impact operations, assets or individuals.",
+          "answer": "Threat",
+          "wrong": [
+            "Vulnerability",
+            "Asset",
+            "Security control"
+          ],
+          "explanation": "This is the definition of a threat."
+        },
+        {
+          "question": "Which term matches this description? A measure of how much damage a given threat can do.",
+          "answer": "Threat severity",
+          "wrong": [
+            "Threat strength",
+            "Threat event frequency",
+            "Likelihood"
+          ],
+          "explanation": "The magnitude of potential to impose a cost."
+        },
+        {
+          "question": "Which term matches this description? The probable level of force a threat agent can apply against an asset.",
+          "answer": "Threat strength",
+          "wrong": [
+            "Threat severity",
+            "Threat event frequency",
+            "Level of risk"
+          ],
+          "explanation": "Also referred to as threat capability."
+        },
+        {
+          "question": "Which term matches this description? The probable frequency that a threat agent will act against an asset.",
+          "answer": "Threat event frequency",
+          "wrong": [
+            "Loss event frequency",
+            "Threat severity",
+            "Threat strength"
+          ],
+          "explanation": "Acting against an asset is threat event frequency."
+        },
+        {
+          "question": "Which term matches this description? A weakness that could be exploited or triggered by a threat source.",
+          "answer": "Vulnerability",
+          "wrong": [
+            "Threat",
+            "Risk",
+            "Impact"
+          ],
+          "explanation": "It may be in a system, procedures, controls or implementation."
+        },
+        {
+          "question": "Which term matches this description? A safeguard or countermeasure to protect confidentiality, integrity and availability.",
+          "answer": "Security control",
+          "wrong": [
+            "Vulnerability",
+            "Privacy culture",
+            "Threat"
+          ],
+          "explanation": "This is the definition of a security control."
+        },
+        {
+          "question": "Which term matches this description? The magnitude of harm expected from unauthorized disclosure, modification, destruction or loss.",
+          "answer": "Impact",
+          "wrong": [
+            "Likelihood",
+            "Threat strength",
+            "Asset"
+          ],
+          "explanation": "This is the definition of impact."
+        },
+        {
+          "question": "Likelihood is also called…",
+          "answer": "loss event frequency",
+          "wrong": [
+            "threat event frequency",
+            "loss magnitude",
+            "threat capability"
+          ],
+          "explanation": "It is the probable frequency of harm to an asset."
+        },
+        {
+          "question": "Which term matches this description? A measure of the extent to which an entity is threatened by a potential circumstance or event.",
+          "answer": "Risk",
+          "wrong": [
+            "Impact",
+            "Vulnerability",
+            "Awareness"
+          ],
+          "explanation": "This is the definition of risk."
+        },
+        {
+          "question": "Which term matches this description? The magnitude of a risk, expressed through consequences and their likelihood.",
+          "answer": "Level of risk",
+          "wrong": [
+            "Threat severity",
+            "Level of identification",
+            "Prejudicial potential"
+          ],
+          "explanation": "It combines consequences and likelihood."
+        },
+        {
+          "question": "A privacy impact assessment (PIA) is an analysis of…",
+          "answer": "how information is handled to ensure it conforms to privacy requirements",
+          "wrong": [
+            "how much hardware an organization owns",
+            "how fast a network transmits data",
+            "how many employees are certified"
+          ],
+          "explanation": "Legal, regulatory and policy requirements."
+        },
+        {
+          "question": "The two factors that contribute to privacy impact are…",
+          "answer": "prejudicial potential and level of identification",
+          "wrong": [
+            "threat severity and threat strength",
+            "awareness and education",
+            "asset value and control cost"
+          ],
+          "explanation": "Damage caused, and ease of identifying data subjects."
+        },
+        {
+          "question": "Which term matches this description? An estimation of how easy it is to identify data subjects.",
+          "answer": "Level of identification",
+          "wrong": [
+            "Prejudicial potential",
+            "Level of risk",
+            "Likelihood"
+          ],
+          "explanation": "It depends on the available data and software."
+        },
+        {
+          "question": "Which term matches this description? An estimation of how much damage all potential consequences of a threat would cause.",
+          "answer": "Prejudicial potential",
+          "wrong": [
+            "Level of identification",
+            "Threat event frequency",
+            "Privacy awareness"
+          ],
+          "explanation": "This is prejudicial potential."
+        },
+        {
+          "question": "Which term matches this description? The extent to which staff understands the importance of information privacy.",
+          "answer": "Privacy awareness",
+          "wrong": [
+            "Privacy culture",
+            "Role-based training",
+            "Certification"
+          ],
+          "explanation": "Awareness is about understanding."
+        },
+        {
+          "question": "Which term matches this description? The extent to which staff demonstrates expected privacy behavior.",
+          "answer": "Privacy culture",
+          "wrong": [
+            "Privacy awareness",
+            "Cybersecurity essentials",
+            "Privacy impact assessment"
+          ],
+          "explanation": "Culture is about behavior."
+        },
+        {
+          "question": "What is the bottom level of the Cybersecurity Learning Continuum, for all employees?",
+          "answer": "Awareness",
+          "wrong": [
+            "Cybersecurity essentials",
+            "Role-based training",
+            "Education/certification"
+          ],
+          "explanation": "It covers acceptable and unacceptable behavior."
+        },
+        {
+          "question": "Which level provides a universal baseline of key security terms and concepts?",
+          "answer": "Cybersecurity essentials",
+          "wrong": [
+            "Awareness",
+            "Role-based training",
+            "Education/certification"
+          ],
+          "explanation": "It is the foundation for later training."
+        },
+        {
+          "question": "Which level gives knowledge and skill specific to an individual’s roles?",
+          "answer": "Role-based training",
+          "wrong": [
+            "Awareness",
+            "Cybersecurity essentials",
+            "Education/certification"
+          ],
+          "explanation": "It supports competency development."
+        },
+        {
+          "question": "Education/certification is intended for…",
+          "answer": "IT (Information Technology) security specialists",
+          "wrong": [
+            "all employees",
+            "visitors",
+            "contractors only"
+          ],
+          "explanation": "It covers risk management and security management."
+        },
+        {
+          "question": "Which two levels are grouped together as “Training” in the figure?",
+          "answer": "Cybersecurity Essentials and Role-Based Training",
+          "wrong": [
+            "Awareness and Education",
+            "Awareness and Cybersecurity Essentials",
+            "Role-Based Training and Certification"
+          ],
+          "explanation": "A brace marks these two levels."
+        },
+        {
+          "question": "A privacy awareness program must reach…",
+          "answer": "all employees, not just those with access to IT (Information Technology) resources",
+          "wrong": [
+            "IT (Information Technology) security staff only",
+            "management only",
+            "only employees with IT (Information Technology) access"
+          ],
+          "explanation": "Topics like visitors and social engineering concern everyone."
+        },
+        {
+          "question": "Risk assessment meets its objective by estimating the potential cost of breaches and…",
+          "answer": "their likelihood",
+          "wrong": [
+            "the staff’s salaries",
+            "the network speed",
+            "the company’s profit"
+          ],
+          "explanation": "Cost plus likelihood."
+        },
+        {
+          "question": "In the risk method figure, threat severity feeds into…",
+          "answer": "Impact",
+          "wrong": [
+            "Likelihood",
+            "Controls",
+            "Asset"
+          ],
+          "explanation": "Severity affects impact."
+        },
+        {
+          "question": "In the risk method figure, the extent of a vulnerability feeds into…",
+          "answer": "Likelihood",
+          "wrong": [
+            "Impact",
+            "Asset value",
+            "Budget"
+          ],
+          "explanation": "Vulnerability affects likelihood."
+        },
+        {
+          "question": "An adversary attempting to get root privileges on a server is the example for…",
+          "answer": "threat strength",
+          "wrong": [
+            "privacy culture",
+            "security control",
+            "level of identification"
+          ],
+          "explanation": "Threat strength or capability."
+        },
+        {
+          "question": "Which term matches this description? The means for disseminating privacy information to all employees.",
+          "answer": "Privacy awareness, training and education program",
+          "wrong": [
+            "Privacy impact assessment",
+            "Risk assessment process",
+            "Security control testing"
+          ],
+          "explanation": "A critical element of a privacy program."
+        },
+        {
+          "question": "High privacy awareness and appropriate training are as important as…",
+          "answer": "any other privacy countermeasure or control",
+          "wrong": [
+            "the company’s marketing plan",
+            "the size of the workforce",
+            "the number of servers"
+          ],
+          "explanation": "Training is itself a key safeguard."
+        },
+        {
+          "question": "Which term matches this description? Activities that explain and promote security, establish accountability and share security news.",
+          "answer": "Awareness",
+          "wrong": [
+            "Cybersecurity essentials",
+            "Role-based training",
+            "Education/certification"
+          ],
+          "explanation": "Definition of awareness."
+        },
+        {
+          "question": "Who needs the cybersecurity essentials level?",
+          "answer": "Employees, including contractors, involved with IT (Information Technology) systems",
+          "wrong": [
+            "IT (Information Technology) security specialists only",
+            "Management only",
+            "Visitors to the building"
+          ],
+          "explanation": "Baseline for anyone using IT (Information Technology)."
+        },
+        {
+          "question": "Which integrates all security skills into a common body of knowledge?",
+          "answer": "Education/certification",
+          "wrong": [
+            "Awareness",
+            "Cybersecurity essentials",
+            "Role-based training"
+          ],
+          "explanation": "It adds multidisciplinary study."
+        },
+        {
+          "question": "Awareness training continually pushes the privacy message to users…",
+          "answer": "in a variety of formats",
+          "wrong": [
+            "only once upon hiring",
+            "through one printed memo",
+            "only after a breach"
+          ],
+          "explanation": "It is continual."
+        },
+        {
+          "question": "Which topic is of concern to all employees?",
+          "answer": "Social engineering threats",
+          "wrong": [
+            "Security architecture design",
+            "Security certification exams",
+            "Server implementation"
+          ],
+          "explanation": "Also physical security, visitors and social media rules."
+        },
+        {
+          "question": "In the risk method figure, the value of an asset feeds into…",
+          "answer": "Impact",
+          "wrong": [
+            "Likelihood",
+            "Controls",
+            "Vulnerability"
+          ],
+          "explanation": "Asset, through its value, leads to Impact."
+        },
+        {
+          "question": "In the risk method figure, threat strength/frequency feeds into…",
+          "answer": "Likelihood",
+          "wrong": [
+            "Impact",
+            "Asset value",
+            "Controls"
+          ],
+          "explanation": "Strength and frequency affect likelihood."
+        },
+        {
+          "question": "In the risk method figure, “What is the impact to business?” is asked by…",
+          "answer": "Impact",
+          "wrong": [
+            "Likelihood",
+            "Asset",
+            "Controls"
+          ],
+          "explanation": "This is the Impact box."
+        },
+        {
+          "question": "In the risk method figure, “How likely is the threat action given the controls?” is asked by…",
+          "answer": "Likelihood",
+          "wrong": [
+            "Impact",
+            "Threat",
+            "Vulnerability"
+          ],
+          "explanation": "This is the Likelihood box."
+        },
+        {
+          "question": "In the risk method figure, the arrow from Impact to Level of Risk is labelled…",
+          "answer": "Loss magnitude",
+          "wrong": [
+            "Loss event frequency",
+            "Effectiveness",
+            "Severity"
+          ],
+          "explanation": "Impact gives the loss magnitude."
+        },
+        {
+          "question": "In the risk method figure, the arrow from Likelihood to Level of Risk is labelled…",
+          "answer": "Loss event frequency",
+          "wrong": [
+            "Loss magnitude",
+            "Extent",
+            "Value"
+          ],
+          "explanation": "Likelihood gives the loss event frequency."
+        },
+        {
+          "question": "Threat strength is also referred to as…",
+          "answer": "threat capability",
+          "wrong": [
+            "threat severity",
+            "loss magnitude",
+            "loss event frequency"
+          ],
+          "explanation": "Threat strength = threat capability."
+        },
+        {
+          "question": "With root privileges on a server, an adversary may be able to…",
+          "answer": "read, alter, or delete files and encrypt files for ransomware",
+          "wrong": [
+            "only view public web pages",
+            "only change the screen color",
+            "improve the server’s security controls"
+          ],
+          "explanation": "This is the threat strength example."
+        },
+        {
+          "question": "A security control protects confidentiality, integrity, and availability and meets a set of defined…",
+          "answer": "security requirements",
+          "wrong": [
+            "marketing goals",
+            "budget estimates",
+            "job titles"
+          ],
+          "explanation": "Defined security requirements."
+        },
+        {
+          "question": "A critical element of an information privacy program is the…",
+          "answer": "privacy awareness, training, and education program",
+          "wrong": [
+            "risk method figure",
+            "security budget",
+            "ransomware protection software"
+          ],
+          "explanation": "It disseminates privacy information to all employees."
+        },
+        {
+          "question": "Acceptable and unacceptable behavior is covered at which level of the Cybersecurity Learning Continuum?",
+          "answer": "Awareness",
+          "wrong": [
+            "Cybersecurity essentials",
+            "Role-based training",
+            "Education/certification"
+          ],
+          "explanation": "Awareness, for all employees."
+        },
+        {
+          "question": "Security basics and literacy, and secure IT (Information Technology) use, are covered at which level?",
+          "answer": "Cybersecurity essentials",
+          "wrong": [
+            "Awareness",
+            "Role-based training",
+            "Education/certification"
+          ],
+          "explanation": "Cybersecurity essentials."
+        },
+        {
+          "question": "Manage, acquire, design and develop, implement and operate, review and evaluate are covered at which level?",
+          "answer": "Role-based training",
+          "wrong": [
+            "Cybersecurity essentials",
+            "Awareness",
+            "Education/certification"
+          ],
+          "explanation": "Role-based training."
+        },
+        {
+          "question": "Risk management and security management are covered at which level?",
+          "answer": "Education/certification",
+          "wrong": [
+            "Role-based training",
+            "Cybersecurity essentials",
+            "Awareness"
+          ],
+          "explanation": "Education/certification, for IT (Information Technology) security specialists."
+        },
+        {
+          "question": "Role-based training is intended for…",
+          "answer": "functional roles relative to IT (Information Technology) systems",
+          "wrong": [
+            "all visitors",
+            "IT (Information Technology) security specialists only",
+            "people who do not use information systems"
+          ],
+          "explanation": "Specific to roles and responsibilities."
+        },
+        {
+          "question": "Cybersecurity essentials is intended to develop secure practices in the use of…",
+          "answer": "IT (Information Technology) resources",
+          "wrong": [
+            "office furniture",
+            "company funds",
+            "marketing materials"
+          ],
+          "explanation": "Secure use of IT resources."
+        },
+        {
+          "question": "Participation in security awareness programs is required for…",
+          "answer": "all employees",
+          "wrong": [
+            "IT (Information Technology) security specialists only",
+            "management only",
+            "contractors only"
+          ],
+          "explanation": "Required for all employees."
+        },
+        {
+          "question": "All employees have some responsibilities related to the protection of PII. What does PII stand for?",
+          "answer": "Personally Identifiable Information",
+          "wrong": [
+            "Private Internet Information",
+            "Personal Information Integrity",
+            "Protected Internal Information"
+          ],
+          "explanation": "PII is Personally Identifiable Information."
+        },
+        {
+          "question": "Awareness training seeks to focus an individual’s attention on…",
+          "answer": "an issue or a set of issues",
+          "wrong": [
+            "a single server",
+            "a certification exam",
+            "the security budget"
+          ],
+          "explanation": "It focuses attention on issues."
+        },
+        {
+          "question": "Which set of topics is of concern to all employees?",
+          "answer": "Physical security, admitting visitors, social media rules, and social engineering threats",
+          "wrong": [
+            "Server design, coding, unit testing, and deployment",
+            "Risk budgeting, pricing, sales, and marketing",
+            "Root privileges, ransomware coding, and file deletion"
+          ],
+          "explanation": "These concern everyone."
+        }
+      ]
+    },
+    {
+      "term": "Final",
+      "topic": "Philippine Data Privacy Law",
+      "questions": [
+        {
+          "question": "The Data Privacy Act of 2012 is Republic Act No.…",
+          "answer": "10173",
+          "wrong": [
+            "10175",
+            "8792",
+            "9995"
+          ],
+          "explanation": "The Data Privacy Act is Republic Act (R.A.) 10173."
+        },
+        {
+          "question": "The Act protects the fundamental human right of privacy and communication while ensuring…",
+          "answer": "free flow of information to promote innovation and growth",
+          "wrong": [
+            "government ownership of all information",
+            "that no data is ever shared",
+            "higher profits for data processors"
+          ],
+          "explanation": "This is from Chapter 1, Section 2 of the Act."
+        },
+        {
+          "question": "The law applies to…",
+          "answer": "processing of all types of personal information and any legal entity involved in it",
+          "wrong": [
+            "government agencies only",
+            "online businesses only",
+            "sensitive information of foreigners only"
+          ],
+          "explanation": "It covers all types of personal information."
+        },
+        {
+          "question": "Which companies are required to register with the National Privacy Commission?",
+          "answer": "At least 250 employees, or access to personal information of at least 1,000 people",
+          "wrong": [
+            "At least 100 employees, or access to information of 500 people",
+            "At least 1,000 employees, or access to information of 250 people",
+            "Only companies with a website"
+          ],
+          "explanation": "The thresholds are 250 employees or 1,000 people."
+        },
+        {
+          "question": "Under Republic Act (R.A.) 10173, your data is treated almost the same way as your…",
+          "answer": "personal property",
+          "wrong": [
+            "public record",
+            "company asset",
+            "government document"
+          ],
+          "explanation": "It should not be taken and used without permission."
+        },
+        {
+          "question": "Data should never be collected, processed and stored without your…",
+          "answer": "explicit consent, unless otherwise provided by law",
+          "wrong": [
+            "email address",
+            "payment",
+            "employer’s approval"
+          ],
+          "explanation": "Explicit consent is required unless the law provides otherwise."
+        },
+        {
+          "question": "Information controllers usually solicit your consent through a…",
+          "answer": "consent form",
+          "wrong": [
+            "firewall",
+            "cease and desist order",
+            "complaint"
+          ],
+          "explanation": "A consent form is the usual way."
+        },
+        {
+          "question": "If your data has been compromised, personal information controllers must…",
+          "answer": "notify you on time",
+          "wrong": [
+            "delete the evidence",
+            "wait until you complain",
+            "sell the remaining data"
+          ],
+          "explanation": "Timely notice is part of this right."
+        },
+        {
+          "question": "Data sharing agreements are subject to review by the…",
+          "answer": "National Privacy Commission",
+          "wrong": [
+            "Department of Justice",
+            "data processor",
+            "mother company"
+          ],
+          "explanation": "The NPC (National Privacy Commission) reviews these agreements."
+        },
+        {
+          "question": "Who heads the NPC (National Privacy Commission)?",
+          "answer": "A Privacy Commissioner, assisted by two Deputy Commissioners",
+          "wrong": [
+            "The Secretary of Justice",
+            "A Data Controller, assisted by two processors",
+            "Three equal Commissioners"
+          ],
+          "explanation": "One Privacy Commissioner and two Deputies."
+        },
+        {
+          "question": "Which is NOT a listed power of the NPC (National Privacy Commission)?",
+          "answer": "Directly imprisoning violators",
+          "wrong": [
+            "Receiving and resolving complaints",
+            "Issuing cease and desist orders",
+            "Monitoring compliance with the DPA (Data Privacy Act)"
+          ],
+          "explanation": "The NPC (National Privacy Commission) recommends prosecution and penalties."
+        },
+        {
+          "question": "The NPC (National Privacy Commission) recommends prosecution and penalties to the…",
+          "answer": "Department of Justice",
+          "wrong": [
+            "Supreme Court",
+            "Department of Trade and Industry",
+            "Philippine Senate"
+          ],
+          "explanation": "Recommendations go to the DOJ (Department of Justice)."
+        },
+        {
+          "question": "On personal information processing, the NPC (National Privacy Commission) can impose a…",
+          "answer": "temporary or permanent ban",
+          "wrong": [
+            "new sales tax",
+            "mandatory data sale",
+            "one-day suspension only"
+          ],
+          "explanation": "It can also issue cease and desist orders."
+        },
+        {
+          "question": "Who has the most responsibility for protecting the data subject’s privacy and rights?",
+          "answer": "Data controller",
+          "wrong": [
+            "Data processor",
+            "Data subject",
+            "Website visitor"
+          ],
+          "explanation": "The controller controls the procedures and purpose of data usage."
+        },
+        {
+          "question": "Who dictates how and why data will be used?",
+          "answer": "Data controller",
+          "wrong": [
+            "Data processor",
+            "Data subject",
+            "Third-party visitor"
+          ],
+          "explanation": "A processor only processes what the controller gives."
+        },
+        {
+          "question": "In the Sterling Company example, Google Analytics is the…",
+          "answer": "data processor",
+          "wrong": [
+            "data controller",
+            "data subject",
+            "Privacy Commissioner"
+          ],
+          "explanation": "Sterling is the controller; Google Analytics processes the data."
+        },
+        {
+          "question": "If the processor is at fault, who remains responsible and can be liable for damages?",
+          "answer": "The controller",
+          "wrong": [
+            "Only the processor",
+            "The data subject",
+            "The NPC (National Privacy Commission)"
+          ],
+          "explanation": "Processing can be subcontracted, but responsibility stays."
+        },
+        {
+          "question": "Those to whom the processing of personal data is outsourced are…",
+          "answer": "personal information processors",
+          "wrong": [
+            "personal information controllers",
+            "data subjects",
+            "Deputy Commissioners"
+          ],
+          "explanation": "Controllers decide the scope; processors do the outsourced work."
+        },
+        {
+          "question": "Under the Data Privacy Act, who is any natural person whose personal data is collected, retained or processed?",
+          "answer": "Data subject",
+          "wrong": [
+            "Data controller",
+            "Data processor",
+            "Privacy Commissioner"
+          ],
+          "explanation": "This is the data subject."
+        },
+        {
+          "question": "What is the order of the arrows in the controller and processor figure?",
+          "answer": "Data Subject → Data Controller → Data Processor",
+          "wrong": [
+            "Data Controller → Data Subject → Data Processor",
+            "Data Processor → Data Controller → Data Subject",
+            "Data Subject → Data Processor → Data Controller"
+          ],
+          "explanation": "Data flows from subject to controller to processor."
+        },
+        {
+          "question": "For outsourcing, the controller must ensure safeguards that maintain…",
+          "answer": "confidentiality, integrity and availability",
+          "wrong": [
+            "accuracy, property and access",
+            "speed, cost and storage",
+            "authenticity, popularity and growth"
+          ],
+          "explanation": "Safeguards are set through contractual or other reasonable means."
+        },
+        {
+          "question": "Which term matches this description? An arrangement involving disclosure of personal data by the controller to a third party.",
+          "answer": "Data sharing",
+          "wrong": [
+            "Outsourcing",
+            "Data masking",
+            "Improper disposal"
+          ],
+          "explanation": "Outsourcing goes to a processor; sharing goes to a third party."
+        },
+        {
+          "question": "Is consent needed to share data with an affiliate or mother company?",
+          "answer": "Yes, consent is still required",
+          "wrong": [
+            "No, affiliates are exempt",
+            "Only if the data is printed",
+            "Only after the data is shared"
+          ],
+          "explanation": "Consent is required even for similar relationships."
+        },
+        {
+          "question": "Data sharing for direct marketing must be covered by a…",
+          "answer": "data-sharing agreement",
+          "wrong": [
+            "verbal promise",
+            "cease and desist order",
+            "traffic analysis"
+          ],
+          "explanation": "This applies to sharing for a commercial purpose."
+        },
+        {
+          "question": "Consent is any indication of will that is…",
+          "answer": "freely given, specific and informed",
+          "wrong": [
+            "forced, general and assumed",
+            "silent, implied and permanent",
+            "paid, public and verbal"
+          ],
+          "explanation": "The data subject agrees to collection or processing."
+        },
+        {
+          "question": "Consent may be evidenced by…",
+          "answer": "written, electronic or recorded means",
+          "wrong": [
+            "written means only",
+            "silence",
+            "a third party’s guess"
+          ],
+          "explanation": "Three kinds of evidence are accepted."
+        },
+        {
+          "question": "Who may give consent on behalf of a data subject?",
+          "answer": "Persons specifically authorized by them",
+          "wrong": [
+            "Any relative",
+            "Any employee of the controller",
+            "The data processor"
+          ],
+          "explanation": "Specific authorization is needed."
+        },
+        {
+          "question": "According to the handout, the imprisonment penalty ranges from…",
+          "answer": "1 to 7 years",
+          "wrong": [
+            "6 months to 2 years",
+            "2 to 10 years",
+            "5 to 12 years"
+          ],
+          "explanation": "Handout: minimum 1 year, maximum 7 years."
+        },
+        {
+          "question": "According to the handout, the fine ranges from…",
+          "answer": "1,000,000 to 7,000,000 Philippine pesos (Php)",
+          "wrong": [
+            "100,000 to 500,000 Philippine pesos (Php)",
+            "500,000 to 1,000,000 Philippine pesos (Php)",
+            "7,000,000 to 10,000,000 Philippine pesos (Php)"
+          ],
+          "explanation": "Handout: not less than 1 million, up to 7 million Philippine pesos (Php)."
+        },
+        {
+          "question": "Which is NOT listed as a punishable act?",
+          "answer": "Publishing a privacy policy",
+          "wrong": [
+            "Improper disposal of personal information",
+            "Malicious disclosure",
+            "Processing for unauthorized purposes"
+          ],
+          "explanation": "Publishing a privacy policy is not a violation."
+        },
+        {
+          "question": "In what year did the Philippines pass the Data Privacy Act?",
+          "answer": "2012",
+          "wrong": [
+            "2016",
+            "2010",
+            "2018"
+          ],
+          "explanation": "Republic Act (R.A.) 10173."
+        },
+        {
+          "question": "Which agency administers and implements the Data Privacy Act?",
+          "answer": "National Privacy Commission",
+          "wrong": [
+            "Department of Justice",
+            "Department of Trade and Industry",
+            "National Bureau of Investigation"
+          ],
+          "explanation": "The DPA (Data Privacy Act) creates the NPC (National Privacy Commission)."
+        },
+        {
+          "question": "Whom can the NPC (National Privacy Commission) compel to abide by its orders?",
+          "answer": "Any entity, public or private",
+          "wrong": [
+            "Public agencies only",
+            "Private companies only",
+            "Foreign companies only"
+          ],
+          "explanation": "It has general authority."
+        },
+        {
+          "question": "Why is Sterling Company the data controller?",
+          "answer": "It decides how the information is used and for what purpose",
+          "wrong": [
+            "It processes data only as Google tells it to",
+            "It is the person whose data is collected",
+            "It reviews data-sharing agreements for the government"
+          ],
+          "explanation": "Deciding purpose makes it the controller."
+        },
+        {
+          "question": "Which term refers to a service provider who must access personal data that are the controller’s responsibility?",
+          "answer": "Data processor",
+          "wrong": [
+            "Data subject",
+            "Data controller",
+            "Privacy Commissioner"
+          ],
+          "explanation": "From the figure."
+        },
+        {
+          "question": "Data sharing is allowed if the data subject consents and has been…",
+          "answer": "given specific information on its purpose and extent",
+          "wrong": [
+            "paid for the information",
+            "registered with the Commission",
+            "hired by the controller"
+          ],
+          "explanation": "Recipients must also be stated."
+        },
+        {
+          "question": "Which is listed as a punishable act?",
+          "answer": "Concealment of security involving sensitive personal information",
+          "wrong": [
+            "Notifying data subjects of a breach on time",
+            "Asking for consent through a consent form",
+            "Signing a data-sharing agreement"
+          ],
+          "explanation": "It is in the penalty list."
+        },
+        {
+          "question": "The DPA (Data Privacy Act of 2012) is described as what kind of privacy legislation?",
+          "answer": "Comprehensive and strict",
+          "wrong": [
+            "Optional and flexible",
+            "Temporary and limited",
+            "Voluntary and informal"
+          ],
+          "explanation": "It is comprehensive and strict privacy legislation."
+        },
+        {
+          "question": "Companies with at least ___ employees are required to register with the NPC (National Privacy Commission).",
+          "answer": "250",
+          "wrong": [
+            "100",
+            "500",
+            "1,000"
+          ],
+          "explanation": "At least 250 employees."
+        },
+        {
+          "question": "Companies with access to the personal and identifiable information of at least ___ people are required to register with the NPC (National Privacy Commission).",
+          "answer": "1,000",
+          "wrong": [
+            "250",
+            "500",
+            "10,000"
+          ],
+          "explanation": "At least 1,000 people."
+        },
+        {
+          "question": "In R.A. (Republic Act) 10173, what does PICs stand for?",
+          "answer": "Personal Information Controllers",
+          "wrong": [
+            "Personal Information Commissioners",
+            "Private Information Companies",
+            "Public Information Controllers"
+          ],
+          "explanation": "PICs are Personal Information Controllers."
+        },
+        {
+          "question": "The law requires that when sharing data, the sharing be covered by an agreement that provides adequate safeguards for the rights of…",
+          "answer": "data subjects",
+          "wrong": [
+            "data processors",
+            "Deputy Commissioners",
+            "website owners"
+          ],
+          "explanation": "The agreement protects the rights of data subjects."
+        },
+        {
+          "question": "How many Deputy Commissioners assist the Privacy Commissioner?",
+          "answer": "Two",
+          "wrong": [
+            "One",
+            "Three",
+            "Five"
+          ],
+          "explanation": "The NPC (National Privacy Commission) has two Deputy Commissioners."
+        },
+        {
+          "question": "The NPC (National Privacy Commission) shall receive and resolve complaints and institute…",
+          "answer": "investigations",
+          "wrong": [
+            "elections",
+            "marketing campaigns",
+            "data-sharing sales"
+          ],
+          "explanation": "Receive and resolve complaints and institute investigations."
+        },
+        {
+          "question": "The NPC (National Privacy Commission) can issue ___ orders.",
+          "answer": "cease and desist",
+          "wrong": [
+            "purchase",
+            "travel",
+            "consent"
+          ],
+          "explanation": "Cease and desist orders."
+        },
+        {
+          "question": "The NPC (National Privacy Commission) has general authority to compel any entity to abide by its orders or to take action in a matter affecting…",
+          "answer": "data privacy",
+          "wrong": [
+            "product pricing",
+            "employee salaries",
+            "network speed"
+          ],
+          "explanation": "A matter affecting data privacy."
+        },
+        {
+          "question": "A data controller controls the procedures and ___ of data usage.",
+          "answer": "purpose",
+          "wrong": [
+            "price",
+            "speed",
+            "storage size"
+          ],
+          "explanation": "Procedures and purpose of data usage."
+        },
+        {
+          "question": "Which processes any data that the data controller gives them?",
+          "answer": "Data processor",
+          "wrong": [
+            "Data subject",
+            "Privacy Commissioner",
+            "Website visitor"
+          ],
+          "explanation": "This is the data processor."
+        },
+        {
+          "question": "In the Sterling Company example, who is the data controller?",
+          "answer": "Sterling Company",
+          "wrong": [
+            "Google Analytics",
+            "The website visitors",
+            "The NPC (National Privacy Commission)"
+          ],
+          "explanation": "Sterling Company decides how the information is used."
+        },
+        {
+          "question": "Which data does Sterling Company’s website collect?",
+          "answer": "The page visitors enter with, the pages visited next, and how long they stayed on each page",
+          "wrong": [
+            "The visitors’ bank accounts and passwords",
+            "The visitors’ medical and school records",
+            "The visitors’ home addresses and salaries"
+          ],
+          "explanation": "These are data on the pages visitors visit."
+        },
+        {
+          "question": "Sterling Company uses Google Analytics to find out…",
+          "answer": "which pages are most popular and which ones are making visitors leave",
+          "wrong": [
+            "which visitors have the highest salaries",
+            "which employees should be promoted",
+            "which competitors to sue"
+          ],
+          "explanation": "This helps them plan their content better."
+        },
+        {
+          "question": "Under the Data Privacy Act, a data controller is responsible for the data in their possession, such as personal data of…",
+          "answer": "employees, prospects/leads, customers or suppliers",
+          "wrong": [
+            "Deputy Commissioners only",
+            "competitors only",
+            "government agencies only"
+          ],
+          "explanation": "From Figure 1."
+        },
+        {
+          "question": "The DPA (Data Privacy Act of 2012) allows a personal information controller to disclose or transfer personal data to a personal information processor for the purposes of…",
+          "answer": "outsourcing the processing of personal data",
+          "wrong": [
+            "selling the personal data",
+            "avoiding registration with the NPC (National Privacy Commission)",
+            "publishing the personal data"
+          ],
+          "explanation": "This is outsourcing."
+        },
+        {
+          "question": "The personal information controller must ensure proper safeguards through…",
+          "answer": "contractual or other reasonable means",
+          "wrong": [
+            "verbal promises only",
+            "social media posts",
+            "the data subject’s own devices"
+          ],
+          "explanation": "Contractual or other reasonable means."
+        },
+        {
+          "question": "A data subject must be given specific information on the purpose and extent of data sharing, including the…",
+          "answer": "intended recipients or categories of recipients",
+          "wrong": [
+            "salary of the controller’s employees",
+            "price of the database",
+            "speed of the network"
+          ],
+          "explanation": "Recipients must be stated."
+        },
+        {
+          "question": "A data-sharing agreement should establish adequate safeguards for data…",
+          "answer": "privacy and security",
+          "wrong": [
+            "speed and storage",
+            "sales and marketing",
+            "design and layout"
+          ],
+          "explanation": "Safeguards for data privacy and security."
+        },
+        {
+          "question": "A punishable act under the Data Privacy Act: Unauthorized ___ of personal and sensitive information.",
+          "answer": "processing",
+          "wrong": [
+            "publishing of a privacy policy",
+            "registration",
+            "notification"
+          ],
+          "explanation": "A punishable act: unauthorized processing."
+        },
+        {
+          "question": "A punishable act under the Data Privacy Act: Accessing personal information and sensitive personal information due to…",
+          "answer": "negligence",
+          "wrong": [
+            "consent",
+            "a court order",
+            "registration"
+          ],
+          "explanation": "A punishable act."
+        },
+        {
+          "question": "A punishable act under the Data Privacy Act: ___ disposal of personal information and sensitive personal information.",
+          "answer": "Improper",
+          "wrong": [
+            "Secure",
+            "Authorized",
+            "Scheduled"
+          ],
+          "explanation": "A punishable act: improper disposal."
+        },
+        {
+          "question": "A punishable act under the Data Privacy Act: Processing of personal information for ___ purposes.",
+          "answer": "unauthorized",
+          "wrong": [
+            "consented",
+            "lawful",
+            "declared"
+          ],
+          "explanation": "A punishable act."
+        },
+        {
+          "question": "A punishable act under the Data Privacy Act: Unauthorized access or intentional…",
+          "answer": "breach",
+          "wrong": [
+            "consent",
+            "registration",
+            "encryption"
+          ],
+          "explanation": "A punishable act."
+        },
+        {
+          "question": "A punishable act under the Data Privacy Act: ___ of security involving sensitive personal information.",
+          "answer": "Concealment",
+          "wrong": [
+            "Improvement",
+            "Monitoring",
+            "Testing"
+          ],
+          "explanation": "A punishable act: concealment."
+        },
+        {
+          "question": "Which two kinds of disclosure are punishable acts?",
+          "answer": "Malicious disclosure and unauthorized disclosure",
+          "wrong": [
+            "Consented disclosure and lawful disclosure",
+            "Verbal disclosure and written disclosure",
+            "Public disclosure and private disclosure"
+          ],
+          "explanation": "Both are listed penalties."
+        }
+      ]
+    }
+  ]
+}
