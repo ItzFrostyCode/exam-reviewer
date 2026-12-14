@@ -1,5 +1,5 @@
-// Offline support: cache the app shell, serve cache-first, refresh in background.
-const CACHE = 'exam-reviewer-v1';
+// Offline support: network-first (always fresh when online), cache fallback offline.
+const CACHE = 'exam-reviewer-v2';
 const ASSETS = [
   './', 'index.html', 'manifest.json',
   'css/style.css',
@@ -21,17 +21,18 @@ self.addEventListener('activate', e => {
 });
 
 self.addEventListener('fetch', e => {
-  if (e.request.method !== 'GET') return;
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const sameOrigin = new URL(req.url).origin === location.origin;
   e.respondWith(
-    caches.match(e.request).then(hit => {
-      const net = fetch(e.request).then(res => {
-        if (res.ok && new URL(e.request.url).origin === location.origin) {
+    fetch(req)
+      .then(res => {
+        if (res.ok && sameOrigin) {
           const copy = res.clone();
-          caches.open(CACHE).then(c => c.put(e.request, copy));
+          caches.open(CACHE).then(c => c.put(req, copy));
         }
         return res;
-      }).catch(() => hit);
-      return hit || net;
-    })
+      })
+      .catch(() => caches.match(req, { ignoreSearch: true }).then(hit => hit || caches.match('index.html')))
   );
 });
